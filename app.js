@@ -434,8 +434,8 @@
       },
       rc: {
         title: "منشآت الخرسانة المسلحة",
-        text: "نُعدّ الحسابات الإنشائية والمخططات التنفيذية للمباني السكنية والعامة والصناعية من الخرسانة المسلحة، وللأساسات والمنشآت الاستنادية. كما نُجري تقييم الأداء والتدعيم للمباني القائمة، والتدقيق المستقل لتصاميم المكاتب الأخرى.",
-        list: ["المباني السكنية والتجارية", "المدارس والمنشآت الصحية والمباني الإدارية", "المنشآت الصناعية ومباني الإنتاج", "مواقف السيارات والأقبية متعددة الطوابق", "الصوامع والمخازن الخرسانية (Silos & Bunkers)", "أساسات المعدات والآلات", "الأساسات الحصيرية والركائز (الخازوقية) والشريطية (Raft, Piled & Strip Foundations)", "الجدران الاستنادية وجدران الأقبية (Retaining Walls)", "التدعيم الإنشائي وتقييم الأداء (Strengthening & Performance Assessment)", "التدقيق المستقل للتصاميم الإنشائية (Independent Design Review)", "جداول الكميات وتقدير التكلفة"]
+        text: "نُعدّ الحسابات الإنشائية والمخططات التنفيذية للمباني السكنية والعامة والصناعية من الخرسانة المسلحة، وللأساسات والمنشآت الاستنادية. كما نُجري تقييم الأداء الإنشائي والتدعيم للمباني القائمة، والتدقيق المستقل لتصاميم المكاتب الأخرى.",
+        list: ["المباني السكنية والتجارية", "المدارس والمنشآت الصحية والمباني الإدارية", "المنشآت الصناعية ومباني الإنتاج", "مواقف السيارات والأقبية متعددة الطوابق", "الصوامع والمخازن الخرسانية (Silos & Bunkers)", "أساسات المعدات والآلات", "الأساسات الحصيرية والركيزية (الخازوقية) والشريطية (Raft, Piled & Strip Foundations)", "الجدران الاستنادية وجدران الأقبية (Retaining Walls)", "التدعيم الإنشائي وتقييم الأداء الإنشائي (Strengthening & Performance Assessment)", "التدقيق المستقل للتصاميم الإنشائية (Independent Design Review)", "جداول الكميات وتقدير التكلفة"]
       },
       steel: {
         title: "المنشآت الفولاذية",
@@ -463,7 +463,7 @@
         ["التصميم الزلزالي", "TBDY 2018 / ASCE 7"],
         ["الأحمال", "TS 498 / ASCE 7"],
         ["تصميم المقاطع والتفاصيل الإنشائية", "TS 500 · TBDY 2018 / ACI 318-25"],
-        ["المباني القائمة: تقييم الأداء والتدعيم", "TBDY 2018، الفصل 15"]
+        ["المباني القائمة: تقييم الأداء الإنشائي والتدعيم", "TBDY 2018، الفصل 15"]
       ] },
       { title: "المنشآت الفولاذية", rows: [
         ["التصميم الزلزالي", "TBDY 2018 / ASCE 7 · AISC 341"],
@@ -529,7 +529,7 @@
   T.ar.waText = T.en.waText; T.ar.waSimilar = T.en.waSimilar; T.ar.qIntro = T.en.qIntro; T.ar.privacy = T.en.privacy;
 
   // Ülke sayfaları (Burak, 26.11.2026): menüde yok, alt bilgiden bağlanır. Yalnız künyedeki bilgiler kullanılır.
-  // Şimdilik TR/EN; Arapçası Gemini kontrolünden sonra eklenecek (o zamana kadar Arapça bağlantı İngilizceye gider).
+  // Arapçası aşağıda (T.ar.countryPages); Gemini kontrolünden sonra 30.11.2026'da yayına alındı (AR_COUNTRY_LIVE).
   T.tr.countryPages = {
     ly: {
       title: "Libya'da Statik Proje",
@@ -589,6 +589,39 @@
     otherTitle: "Our Concrete and Steel Projects"
   };
 
+  // Arapça ülke sayfaları (Burak, 30.11.2026). Metin ceviri/arapca.md'de; Gemini kontrolünden sonra yayına alınır
+  // (tools/build.js AR_COUNTRY_LIVE). Önizlemede her zaman görünür.
+  T.ar.svcScope = "نطاق الخدمات";
+  T.ar.countryPages = {
+    ly: {
+      title: "التصميم الإنشائي في ليبيا",
+      lead: "نُعدّ التصاميم الإنشائية للمنشآت الخرسانية والفولاذية ومحطات المعالجة والمنشآت الحاوية للمياه في ليبيا، لصالح المقاولين الرئيسيين وشركات هندسة العمليات.",
+      meta: "التصميم الإنشائي في ليبيا: منشآت الخرسانة المسلحة والمنشآت الفولاذية، ومحطات معالجة مياه الصرف الصحي، وخزانات المياه والمنشآت الحاوية للمياه، بالإضافة إلى جداول الكميات الإنشائية لمرحلة المناقصة. مشاريع مرجعية في سلوق والبيضاء.",
+      intro: [
+        "تتركّز أعمالنا المنجزة في ليبيا حتى الآن على محطات المعالجة وخزانات المياه. ففي محطة معالجة مياه الصرف الصحي في سلوق بسعة 12,000 م³/يوم، أعددنا مراجعات التصميم القائم، وشملت جميع منشآت المحطة البالغ عددها 25 منشأة. وفي المدينة نفسها أعددنا التصميم الإنشائي لخزان مياه شرب بسعة 20,000 م³ ومحطة ضخ.",
+        "وفي البيضاء أعددنا الوثائق الإنشائية لمرحلة المناقصة لثلاث محطات معالجة مياه صرف صحي بسعات 25,000 و75,000 و100,000 م³/يوم، وفازت بالمناقصة الشركة التي عملنا لصالحها. وقد نفّذنا أعمالنا في ليبيا لصالح المقاول الرئيسي Set Construction / Timtaş.",
+        "في مرحلة المناقصة ندعم المقاولين المتقدمين بجداول الكميات الإنشائية (BOQ)، ونُعدّ التصميم التنفيذي للمقاول الذي ترسو عليه المناقصة، ونقدّم الدعم الفني لتصاميمنا طوال مرحلة التنفيذ. نتواصل باللغتين الإنجليزية والتركية."
+      ],
+      projTitle: "مشاريعنا في ليبيا"
+    },
+    iq: {
+      title: "التصميم الإنشائي في العراق",
+      lead: "نُعدّ التصاميم الإنشائية للمنشآت الخرسانية والفولاذية ومحطات المعالجة والمنشآت الحاوية للمياه في العراق، لصالح المقاولين الرئيسيين وشركات هندسة العمليات والمستثمرين.",
+      meta: "التصميم الإنشائي في العراق: منشآت الخرسانة المسلحة والمنشآت الفولاذية، ومحطات معالجة مياه الصرف الصحي والمنشآت الحاوية للمياه، بالإضافة إلى جداول الكميات الإنشائية لمرحلة المناقصة. مشاريع مرجعية في البصرة وحلبجة.",
+      intro: [
+        "تتركّز أعمالنا المنجزة في العراق حتى الآن على محطات معالجة مياه الصرف الصحي. ففي البصرة صمّمنا الأحواض الخرسانية المسلحة والقنوات وأحواض الترسيب الدائرية (Circular Clarifiers) لمحطة معالجة مياه صرف صحي بسعة 155,000 م³/يوم، وسُلّم التصميم في نوفمبر 2025.",
+        "وفي حلبجة أعددنا لصالح Halabja Group التصميم الإنشائي لعشر منشآت في محطة معالجة مياه صرف صحي بسعة 800 م³/يوم، تشمل أحواضًا خرسانية مسلحة وحوض ترسيب دائريًا.",
+        "في مرحلة المناقصة ندعم المقاولين المتقدمين بجداول الكميات الإنشائية (BOQ)، ونُعدّ التصميم التنفيذي للمقاول الذي ترسو عليه المناقصة، ونقدّم الدعم الفني لتصاميمنا طوال مرحلة التنفيذ. نتواصل باللغتين الإنجليزية والتركية."
+      ],
+      projTitle: "مشاريعنا في العراق"
+    }
+  };
+  T.ar.countryCommon = {
+    rcSteel: "وإلى جانب محطات المعالجة، نُعدّ التصاميم الإنشائية لمنشآت الخرسانة المسلحة والمنشآت الفولاذية مثل المباني والمنشآت الصناعية والمستودعات والورش. وفيما يلي بعض المشاريع التي أنجزناها في هذه المجالات في تركيا.",
+    scope: ["المباني السكنية والتجارية والعامة", "المنشآت الصناعية ومباني الإنتاج", "المستودعات والورش الفولاذية والمنشآت داخل المصانع", "أساسات المعدات والآلات", "محطات معالجة مياه الصرف الصحي ومياه الشرب", "خزانات المياه ومحطات الضخ", "جداول الكميات الإنشائية لمرحلة المناقصة (BOQ)", "الدعم الهندسي أثناء التنفيذ"],
+    otherTitle: "مشاريعنا في الخرسانة المسلحة والمنشآت الفولاذية"
+  };
+
   // Arapça sayı-isim uyumu: 1 → tekil "واحد", 2 → ikil, 3–10 → çoğul, 11+ → tekil mansub (temyiz).
   function arCount(n, one, two, few, many) {
     if (n === 1) return one; if (n === 2) return two;
@@ -606,7 +639,13 @@
   var P = window.PROJECTS || [];
   // Teknik notlar (notes.js), en yeni önce. Arapçası yok: Arapça sayfalar İngilizce nota bağlanır.
   var N = (window.NOTES || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
-  function enOnly(view) { view = view || ""; return view === "privacy" || view === "notes" || view.indexOf("n-") === 0 || view.indexOf("s-") === 0 || view.indexOf("c-") === 0; }
+  // Ülke sayfalarının Arapçası önizlemede hep görünür; yayında yalnız SITE.arCountry açıksa (tools/build.js AR_COUNTRY_LIVE).
+  function enOnly(view) {
+    view = view || "";
+    var s = window.SITE || {};
+    return view === "privacy" || view === "notes" || view.indexOf("n-") === 0 || view.indexOf("s-") === 0 ||
+      (view.indexOf("c-") === 0 && !!s.static && !s.arCountry);
+  }
 
   // Sıra: biten işler teslim tarihine göre yeniden eskiye; tarihi olmayanlar en sonda.
   // Devam edenler en önde değil, ilk ONGOING_AFTER biten işin arkasına girer (Burak'ın isteği).
@@ -967,7 +1006,8 @@
     return '<section class="page-head"><div class="wrap"><h1 class="svc-h1">' + esc(TC(pg.title)) + '</h1><p class="lead">' + esc(pg.lead) + "</p></div></section>" +
       '<section class="block block-tight"><div class="wrap svc-page"><div class="svc-main">' + intro.map(function (q) { return "<p>" + esc(q) + "</p>"; }).join("") +
       "<h2>" + esc(TC(x.svcScope)) + '</h2><ul class="svc-list">' + cc.scope.map(function (li) { return "<li>" + esc(TC(li)) + "</li>"; }).join("") + "</ul>" +
-      '<div class="svc-other">' + ["rc", "steel", "water"].map(function (q) { return '<a class="arrow" href="' + href("s-" + q) + '">' + esc(TC(x.svcPages[q].title)) + "</a>"; }).join("") + "</div></div>" +
+      '<div class="svc-other">' + (x.svcPages ? ["rc", "steel", "water"].map(function (q) { return '<a class="arrow" href="' + href("s-" + q) + '">' + esc(TC(x.svcPages[q].title)) + "</a>"; }).join("")
+        : '<a class="arrow" href="' + href("services") + '">' + esc(TC(x.servicesTitle)) + "</a>") + "</div></div>" + // Arapçada ayrı hizmet sayfası yok
       '<aside class="svc-side"><div class="media svc-img' + (model ? " is-model" : "") + '"><img ' + imgAttrs(im, SZ.side) + ' alt="' + svcAlt(im) + '"></div></aside></div></section>' +
       codesStrip() +
       (rel.length ? '<section class="block block-tight"><div class="wrap">' + sectionHead(pg.projTitle, "", '<a class="arrow" href="' + href("projects") + '">' + esc(TC(x.allProjects)) + "</a>") + '<div class="grid">' + rel.map(card).join("") + "</div></div></section>" : "") +
@@ -1056,7 +1096,7 @@
       fnote: esc(x.footerNote),
       fcompany: esc(x.company),
       flinks: nav.map(function (n) { return '<a href="' + href(n[0]) + '">' + esc(n[1]) + "</a>"; }).join("") +
-        Object.keys(COUNTRY).map(function (k) { var cp = (x.countryPages || T.en.countryPages)[k]; return '<a href="' + href("c-" + k) + '">' + esc(TC(cp.title)) + "</a>"; }).join("") +
+        Object.keys(COUNTRY).map(function (k) { var cp = (lang === "ar" && enOnly("c-" + k) ? T.en.countryPages : x.countryPages || T.en.countryPages)[k]; return '<a href="' + href("c-" + k) + '">' + esc(TC(cp.title)) + "</a>"; }).join("") +
         '<a href="' + href("privacy") + '">' + esc(x.privacyLink) + '</a><a href="mailto:' + MAIL + '">' + MAIL + "</a>" +
         SOCIAL.map(function (s) { return '<a class="soc" href="' + s[1] + '" target="_blank" rel="noopener" aria-label="' + s[0] + '" title="' + s[0] + '">' + s[3] + "</a>"; }).join("")
     };
