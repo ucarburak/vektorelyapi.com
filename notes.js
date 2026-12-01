@@ -137,5 +137,51 @@ window.NOTES = [
     "At Vektörel Yapı, we prepare structural calculations and construction drawings for steel structures in warehouses, workshops, agricultural and industrial buildings. The model shown is from the Novart workshop building at Teknopark İstanbul."
    ]
   }
+ },
+ {
+  "slug": "su-tutan-yapilarda-catlak-kontrolu",
+  "date": "2026-12-01",
+  "cat": "water",
+  "image": {
+   "src": "kutahya-4.jpg",
+   "fit": "contain",
+   "alt": {
+    "tr": "Kütahya OSB Atıksu Arıtma Tesisi havuz hesap modeli",
+    "en": "Kütahya OIZ Wastewater Treatment Plant, basin analysis model"
+   }
+  },
+  "related": "kutahya-osb-aat",
+  "title": {
+   "tr": "Su Tutan Betonarme Yapılarda Çatlak Kontrolü Neden Önemlidir?",
+   "en": "Why Crack Control Matters in Water-Retaining Concrete Structures"
+  },
+  "summary": {
+   "tr": "Su tutan betonarme yapılarda çatlakların neden oluştuğuna ve tasarımda neden ayrıca ele alındığına genel bir bakış.",
+   "en": "A general look at why cracks form in water-retaining concrete structures and why design treats them as a separate concern."
+  },
+  "body": {
+   "tr": [
+    "Atıksu arıtma havuzları, içme suyu depoları ve hazneler, içlerindeki suyu uzun yıllar boyunca güvenle tutmak üzere tasarlanır. Bu yapılarda taşıyıcılık kadar sızdırmazlık da temel bir gerekliliktir. Betonarme, doğası gereği çatlayabilen bir malzemedir. Bu nedenle su tutan yapılarda çatlakların kontrol altında tutulması, tasarımın önemli bir parçasıdır.",
+    "## Çatlaklar Neden Oluşur?",
+    "Betonda çatlaklar farklı nedenlerle oluşabilir. Suyun basıncı ve toprak itkisi gibi yükler, duvarlarda ve tabanda eğilme ve çekme etkileri yaratır. Bunların yanında betonun prizi sırasındaki ısı değişimleri, kuruma ve rötre, mevsimsel sıcaklık farkları ve yapının farklı bölümlerinin birbirini kısıtlaması da çatlaklara yol açabilir. Bu etkilerin bir kısmı, yapı henüz suyla doldurulmadan önce ortaya çıkar. Bu nedenle çatlak davranışı, yalnızca işletme yükleri altında değil, inşaat süreci boyunca da düşünülür.",
+    "## Çatlak Kontrolü Neyi Korur?",
+    "Çatlak kontrolünün amacı çatlakları tamamen ortadan kaldırmak değildir. Amaç, çatlakların genişliğini ve dağılımını yapının işlevine uygun sınırlar içinde tutmaktır. Kontrolsüz çatlaklar sızıntıya yol açabilir. Sızıntı yalnızca su kaybı anlamına gelmez; içeri giren nem ve atıksudaki kimyasal etkenler donatının korozyonuna neden olabilir ve yapının ömrünü kısaltabilir. Arıtma tesislerinde çevredeki toprağın ve yeraltı suyunun korunması da bu konunun bir parçasıdır.",
+    "İşletmedeki bir tesiste sonradan yapılan onarımlar, havuzun boşaltılmasını ve işletmenin bir süre aksamasını gerektirebilir. Bu nedenle çatlak davranışı, tasarımın başından itibaren dikkate alınır.",
+    "## Tasarımdaki Yeri",
+    "Çatlak kontrolü, statik projede eleman kalınlıkları, donatı düzeni, beton sınıfı ve derz yerleri gibi kararlarla birlikte ele alınır. Su tutan yapılara özgü yönetmelikler bu konuda ayrı hükümler içerir; BS 8007, ACI 350 ve EN 1992-3 bunlara örnektir. Hangi yönetmeliğin kullanılacağı, projenin yerine ve şartnamesine göre belirlenir. Tasarımın yanı sıra sahada beton dökümü, kür ve derz uygulaması da yapının çatlak davranışını etkiler. Havuzlarda işletmeye alınmadan önce yapılan sızdırmazlık deneyi, yapının bu açıdan beklentiyi karşılayıp karşılamadığını gösterir.",
+    "Vektörel Yapı olarak su tutan yapıların statik projelerinde çatlak kontrolünü taşıyıcılık hesaplarıyla birlikte, projenin yerine ve şartnamesine göre ilgili yönetmeliklerle değerlendiriyoruz. Görseldeki model, Kütahya OSB Atıksu Arıtma Tesisi projesine aittir."
+   ],
+   "en": [
+    "Wastewater treatment basins, drinking water reservoirs and tanks are designed to hold water safely for many years. In these structures, watertightness is as fundamental a requirement as strength. Reinforced concrete is, by nature, a material that cracks. Keeping those cracks under control is therefore an essential part of designing water-retaining structures.",
+    "## Why Cracks Form",
+    "Cracks in concrete have several causes. Water pressure and earth pressure produce bending and tension in the walls and base slab. Beyond these loads, heat released as the concrete sets, drying shrinkage, seasonal temperature changes and the restraint that one part of a structure places on another can all lead to cracking. Some of these effects appear before the structure is ever filled with water, so cracking is considered throughout construction, not only under operating loads.",
+    "## What Crack Control Protects",
+    "The aim of crack control is not to eliminate cracks altogether. It is to keep their width and distribution within limits that suit the function of the structure. Uncontrolled cracks can cause leakage, and leakage means more than lost water: moisture and aggressive substances in wastewater can corrode the reinforcement and shorten the life of the structure. At treatment plants, protecting the surrounding soil and groundwater is also part of the picture.",
+    "Repairs carried out later at an operating plant may require a basin to be emptied and operations to be interrupted for a time. This is why cracking behaviour is considered from the very start of the design.",
+    "## Its Place in Design",
+    "In a structural design, crack control is addressed together with decisions on member thickness, reinforcement layout, concrete grade and joint locations. Codes for water-retaining structures contain specific provisions on the subject; BS 8007, ACI 350 and EN 1992-3 are examples. Which code applies depends on the project's location and specification. Alongside design, concrete placement, curing and joint construction on site also influence how a structure cracks. The watertightness test carried out on basins before commissioning shows whether the structure meets expectations in this respect.",
+    "At Vektörel Yapı, we assess crack control together with the strength design of water-retaining structures, using the codes that apply to each project's location and specification. The model shown is from the Kütahya OIZ Wastewater Treatment Plant."
+   ]
+  }
  }
 ];
