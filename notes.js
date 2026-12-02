@@ -183,5 +183,62 @@ window.NOTES = [
     "At Vektörel Yapı, we assess crack control together with the strength design of water-retaining structures, using the codes that apply to each project's location and specification. The model shown is from the Kütahya OIZ Wastewater Treatment Plant."
    ]
   }
+ },
+ {
+  "slug": "celik-mi-betonarme-mi-depremde-hangisi-daha-dayanikli",
+  "date": "2026-12-02",
+  "cat": "steel",
+  "image": {
+   "src": "mesire-2.jpg",
+   "fit": "contain",
+   "alt": {
+    "tr": "Betonarme temellere oturan çelik taşıyıcı sistem, hesap modeli",
+    "en": "Steel structure on reinforced concrete foundations, analysis model"
+   }
+  },
+  "title": {
+   "tr": "Çelik Mi, Betonarme Mi? Depremde Hangisi Daha Dayanıklı?",
+   "en": "Steel or Concrete: Which Performs Better in an Earthquake?"
+  },
+  "summary": {
+   "tr": "Taşıyıcı sistem seçiminde en sık sorulan soru: yönetmeliğe göre tasarlanıp projesine uygun yapılan çelik ve betonarme yapılar, depremde aynı güvenlik seviyesini hedefler.",
+   "en": "The question we hear most when choosing a structural system. Steel and concrete buildings designed to the code and built as designed are aimed at the same level of seismic safety."
+  },
+  "body": {
+   "tr": [
+    "Bir yapının statik projesi konuşulurken en sık duyduğumuz sorulardan biri şu: \"Çelik mi yapalım, betonarme mi? Depremde hangisi daha sağlam?\" Çok yerinde bir soru. Yalnız cevabı malzemede değil, yapının nasıl tasarlandığında ve nasıl inşa edildiğinde aramak gerekiyor.",
+    "## Yönetmelik İkisinden de Aynı Şeyi İster",
+    "Türkiye Bina Deprem Yönetmeliği (TBDY 2018), yapının hangi malzemeyle yapıldığına bakmadan aynı güvenlik hedefini koyar. Tasarım depreminde, yapı için seçilen performans seviyesinin koşullarının sağlanması hedeflenir. Çelikte de betonarmede de bu hedefe giden yol farklıdır, hedefin kendisi değişmez.",
+    "Bu yüzden yönetmelik her sistem için ayrı kurallar tanımlar. Betonarmede kolon ve kiriş boyutları, etriye aralıkları ve donatı detayları; çelikte kesitlerin narinliği, birleşimler ve çaprazların davranışı ayrı ayrı kontrol edilir. Her sistemin depremde enerji tüketme biçimi farklı olduğu için hesapta kullanılan katsayılar da farklıdır.",
+    "## Çeliğin Artıları ve Eksileri",
+    "Çelik yapı, aynı işi gören betonarme bir yapıdan çok daha hafiftir. Deprem kuvveti yapının kütlesiyle doğrudan ilişkili olduğundan hafif yapıya daha az kuvvet gelir. Çelik ayrıca sünek bir malzemedir. Yönetmelik kurallarına uygun detaylandırıldığında, aşırı yüklendiğinde aniden kırılmaz; şekil değiştirerek enerjiyi sönümler. Geniş açıklıklı depo, atölye ve fabrika yapılarında sık tercih edilmesinin bir nedeni de budur.",
+    "Çelik yapının başarısı ise büyük ölçüde birleşimlere bağlıdır. Kaynak ve bulon detayları doğru tasarlanmaz ya da şantiyede projeye uygun yapılmazsa, elemanlar ne kadar güçlü olursa olsun sistem beklenen davranışı gösteremez. Çelik yapılar daha esnek olduğu için deprem sırasındaki yer değiştirmelerin de sınırlanması gerekir. Yangına ve korozyona karşı koruma da işin bir parçasıdır, sonradan düşünülecek bir ayrıntı değil.",
+    "## Betonarmenin Artıları ve Eksileri",
+    "Türkiye'de konut ve ticari yapıların büyük çoğunluğu betonarmedir. Betonarme rijit bir sistemdir, deprem sırasında daha az yer değiştirir. Perdeli sistemlerle çok katlı yapılarda dengeli bir taşıyıcı sistem kurmak kolaylaşır. Yangına karşı dayanımı da malzemenin kendisinden gelir.",
+    "Buna karşılık betonarme yapı ağırdır ve deprem kuvveti bu ağırlıkla birlikte artar. Betonarmenin depremdeki davranışı da büyük ölçüde şantiyede belirlenir: betonun dayanımı, etriyelerin projedeki aralıkla ve doğru kancayla konması, donatının yeterli boyda eklenmesi gibi. Projede doğru çizilmiş bir detay, sahada uygulanmazsa yapıya bir katkısı olmaz.",
+    "## Asıl Belirleyici: Proje ve Uygulama",
+    "Depremlerden sonra yapılan incelemelerde ağır hasar gören yapıların ortak noktası çoğu zaman malzeme türü değildir. Yönetmeliğe uygun hazırlanmamış projeler, düşük dayanımlı beton, eksik ya da yanlış yerleştirilmiş donatı, denetimsiz uygulama ve kullanım sırasında yapılan izinsiz değişiklikler çok daha belirleyicidir. Yönetmeliğe göre tasarlanmış ve projesine uygun inşa edilmiş bir yapı, çelik de olsa betonarme de olsa aynı güvenlik seviyesine göre boyutlandırılmış olur.",
+    "## Seçim Neye Göre Yapılır?",
+    "Bu durumda çelik ile betonarme arasındaki tercih, \"hangisi daha sağlam\" sorusuyla değil, yapının ihtiyaçlarıyla yapılır. Açıklıklar ve kat sayısı, kullanım amacı, zemin koşulları, inşaat süresi, bütçe, yangın ve korozyon şartları birlikte değerlendirilir. Çoğu zaman en uygun çözüm ikisinin birlikte kullanılmasıdır; betonarme temel ve bodrum üzerine oturan çelik bir üst yapı gibi.",
+    "Vektörel Yapı olarak betonarme ve çelik yapıların statik projelerini TBDY 2018'e göre hazırlıyoruz. Görselde betonarme temellere oturan çelik bir taşıyıcı sistemin hesap modeli yer alıyor."
+   ],
+   "en": [
+    "When we discuss the structural design of a new building, one question comes up more than any other: \"Should we build in steel or in concrete? Which one is safer in an earthquake?\" It is a fair question. The answer, though, lies less in the material than in how the building is designed and how it is built.",
+    "## The Code Asks the Same of Both",
+    "The Turkish Building Earthquake Code (TBDY 2018) sets the same safety objective regardless of the material. Under the design earthquake, the aim is to meet the conditions of the performance level chosen for the building. Steel and reinforced concrete reach that objective by different routes; the objective itself does not change.",
+    "That is why the code has separate rules for each system. In reinforced concrete, member sizes, tie spacing and reinforcement detailing are checked; in steel, section slenderness, connections and the behaviour of bracing. Because each system dissipates earthquake energy in its own way, the factors used in the analysis differ as well.",
+    "## Steel: Strengths and Weaknesses",
+    "A steel building is much lighter than a concrete building doing the same job. Earthquake forces are directly related to mass, so a lighter building attracts smaller forces. Steel is also ductile. When it is detailed in line with the code, it does not fail suddenly under overload but deforms and absorbs energy. This is one reason it is so common in long-span warehouses, workshops and factory buildings.",
+    "The performance of a steel structure, however, depends heavily on its connections. If welded and bolted details are poorly designed, or not built as drawn, the system will not behave as intended, however strong the members are. Steel frames are also more flexible, so lateral displacements during an earthquake have to be kept within limits. Protection against fire and corrosion is part of the design, not an afterthought.",
+    "## Reinforced Concrete: Strengths and Weaknesses",
+    "Most residential and commercial buildings in Türkiye are reinforced concrete. Concrete frames are stiff and sway less during an earthquake, and shear walls make it easier to give multi-storey buildings a well-balanced structural system. Its fire resistance comes from the material itself.",
+    "On the other hand, concrete buildings are heavy, and earthquake forces grow with that weight. Their seismic behaviour is also decided largely on site: concrete strength, ties placed at the specified spacing with proper hooks, and reinforcement lapped over the required length. A detail drawn correctly on paper adds nothing to the building if it is not built that way.",
+    "## What Really Decides It: Design and Construction",
+    "When buildings are inspected after an earthquake, what the heavily damaged ones have in common is usually not the material. Designs that ignore the code, low-strength concrete, missing or misplaced reinforcement, unsupervised construction and unauthorised alterations during use matter far more. A building designed to the code and built as designed is sized for the same level of safety, whether it is steel or concrete.",
+    "## So How Is the Choice Made?",
+    "The choice between steel and concrete is therefore made on the building's needs, not on which material is \"stronger\". Spans and number of storeys, use, ground conditions, construction time, budget, fire and corrosion requirements are weighed together. Quite often the best answer is a combination of the two, such as a steel superstructure on a concrete foundation and basement.",
+    "At Vektörel Yapı, we prepare the structural design of reinforced concrete and steel buildings to TBDY 2018. The image shows the analysis model of a steel structure sitting on reinforced concrete foundations."
+   ]
+  }
  }
 ];

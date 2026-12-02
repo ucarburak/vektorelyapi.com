@@ -46,6 +46,7 @@
 
 ## Technical Notes
 
+- [Steel or Concrete: Which Performs Better in an Earthquake?](https://www.vektorelyapi.com/en/technical-notes/celik-mi-betonarme-mi-depremde-hangisi-daha-dayanikli/): The question we hear most when choosing a structural system. Steel and concrete buildings designed to the code and built as designed are aimed at the same level of seismic safety.
 - [Why Crack Control Matters in Water-Retaining Concrete Structures](https://www.vektorelyapi.com/en/technical-notes/su-tutan-yapilarda-catlak-kontrolu/): A general look at why cracks form in water-retaining concrete structures and why design treats them as a separate concern.
 - [Hydrodynamic Effects in Water-Retaining Structures](https://www.vektorelyapi.com/en/technical-notes/su-tutan-yapilarda-hidrodinamik-etkiler/): A general look at the additional forces the contained water transfers to a tank during an earthquake.
 - [How the Turkish Seismic Code (TBDY 2018) Shapes a Structural Design](https://www.vektorelyapi.com/en/technical-notes/tbdy-2018-statik-projeye-nasil-yansir/): A general look at the design decisions influenced by the Turkish Building Earthquake Code.
