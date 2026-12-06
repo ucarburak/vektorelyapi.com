@@ -240,5 +240,59 @@ window.NOTES = [
     "At Vektörel Yapı, we prepare the structural design of reinforced concrete and steel buildings to TBDY 2018. The image shows the analysis model of a steel structure sitting on reinforced concrete foundations."
    ]
   }
+ },
+ {
+  "slug": "aritma-tesislerinde-deprem-hesabi",
+  "date": "2026-12-06",
+  "cat": "water",
+  "image": {
+   "src": "manisa-3.jpg",
+   "fit": "contain",
+   "alt": {
+    "tr": "Uzunburun Katı Atık Tesisi havalandırma havuzu hesap modeli",
+    "en": "Uzunburun Solid Waste Facility, aeration basin analysis model"
+   }
+  },
+  "related": "manisa-uzunburun",
+  "title": {
+   "tr": "Arıtma Tesislerinde Deprem Hesabı: Su Tutan Yapılar Neden Bina Gibi Hesaplanmaz?",
+   "en": "Seismic Analysis in Treatment Plants: Why Water-Retaining Structures Are Not Analysed Like Buildings"
+  },
+  "summary": {
+   "tr": "Statik hesap programlarının deprem hesabı bina tipi yapılara göre kuruludur. Su tutan yapılarda suyu modele kütle olarak tanımlamak bile bu hesabı tek başına doğru kılmaz.",
+   "en": "Structural analysis software sets up seismic analysis for buildings. In water-retaining structures, even defining the water as mass in the model is not enough on its own."
+  },
+  "body": {
+   "tr": [
+    "Bir binanın deprem hesabında izlenen yol bellidir. Statik hesap programları yapının kendi ağırlığını ve hareketli yüklerin yönetmeliğin öngördüğü kısmını kat seviyelerinde toplar, deprem kuvvetini de bu kütlelerden ve yapının titreşim özelliklerinden hesaplar. Programların deprem hesabı büyük ölçüde bu davranışa, yani bina tipi yapılara göre kurulmuştur.",
+    "Arıtma tesislerindeki yapıların önemli bir kısmı ise su tutar: havalandırma havuzları, çöktürme havuzları, dengeleme hazneleri, temiz su depoları. Bu yapılarda deprem hesabının merkezinde su vardır. Su da bir binadaki döşeme ya da eşya gibi davranmaz.",
+    "## Suyu Kütle Olarak Tanımlamak Yetmez",
+    "Akla gelen ilk yol, haznedeki suyun ağırlığını hesap modeline ek kütle olarak tanımlamaktır. Böylece program suyu da hesaba katmış olur. Ama bu durumda su, duvarlara ve tabana yapışık, yapıyla birlikte aynı şekilde hareket eden katı bir kütle gibi kabul edilir. Gerçekte durum böyle değildir.",
+    "Deprem sırasında suyun bir kısmı hazneyle birlikte hareket eder. Serbest yüzeye yakın kısım ise kendi ritminde, çok daha yavaş çalkalanır. Bu iki davranışın yapıya aktardığı kuvvetler farklıdır, etkidikleri yükseklik farklıdır ve deprem sırasında en büyük değerlerine aynı anda ulaşmazlar. Su tek parça bir kütle gibi tanımlandığında hem toplam kuvvet hem de bu kuvvetin duvarlara dağılışı gerçekte olduğundan farklı çıkabilir. Bu iki bileşeni daha önce Su Tutan Yapılarda Hidrodinamik Etkiler notumuzda anlatmıştık.",
+    "## Kuvvet Duvara Nasıl Gelir?",
+    "Binada deprem kuvveti kat seviyelerinde toplanır. Su tutan bir yapıda ise suyun etkisi duvar yüzeyine yayılan bir basınç olarak gelir ve bu basınç duvar yüksekliği boyunca belirli bir dağılım izler. Duvarlar, taban ve birleşim bölgeleri bu basınca göre tasarlanır. Bu nedenle deprem sırasında oluşan ek su basınçları ayrıca hesaplanır ve hesap modeline yük olarak verilir. Programın kendiliğinden bulduğu bina tipi deprem kuvveti bunun yerini tutmaz.",
+    "## Farklı Beklenti, Farklı Katsayılar",
+    "Bina yönetmelikleri, yapının şiddetli bir depremde kontrollü biçimde hasar alarak enerji tüketmesine izin verir ve hesapta kullanılan katsayıları buna göre belirler. Su tutan bir yapıdan ise depremden sonra da su tutmaya devam etmesi beklenir. Bu yüzden ACI 350.3 gibi su tutan yapılara özgü yönetmelikler, bina yönetmeliklerinden farklı katsayılar ve sönüm değerleri tanımlar. Çalkalanma etkisi yapının değil suyun kendi salınımına bağlı olduğu için ayrı ele alınır.",
+    "Bunların yanında gömülü yapılarda deprem sırasında artan toprak itkisi, depremin düşey bileşeninin su basıncına etkisi ve çalkalanmanın su yüzeyinde oluşturduğu dalgalanma da tasarımda değerlendirilir. Dalgalanma, haznede bırakılacak hava payını ve varsa örtünün tasarımını doğrudan ilgilendirir.",
+    "## Program Bir Araçtır",
+    "Bu farklar, statik hesap programlarının su tutan yapılarda işe yaramadığı anlamına gelmez. Programlar bu yapılarda da temel araçtır. Fark, programa neyin ve nasıl tanıtıldığındadır. Suyun deprem etkisi ilgili yönetmeliğe göre ayrıca hesaplanır, modele doğru biçimde aktarılır ve sonuçlar bu gözle değerlendirilir. Bina hesabındaki alışkanlıklarla kurulan bir model, su tutan yapının depremdeki davranışını doğru yansıtmayabilir.",
+    "Vektörel Yapı olarak arıtma tesislerindeki su tutan yapıların deprem hesabını, projenin yerine ve şartnamesine göre TBDY 2018, ACI 350.3 ve ilgili yönetmeliklerle yapıyoruz. Görseldeki model, Manisa Büyükşehir Belediyesi'nin Uzunburun Katı Atık Tesisi'ndeki havalandırma havuzuna (500 m³/gün) aittir."
+   ],
+   "en": [
+    "Seismic analysis of a building follows a familiar path. Structural analysis software lumps the self-weight of the structure, together with the share of live load the code calls for, at each floor level, and works out the earthquake forces from these masses and the dynamic properties of the structure. In other words, the seismic routines in these programs are built largely around how buildings behave.",
+    "Many of the structures in a treatment plant, however, hold water: aeration basins, clarifiers, equalisation tanks, clean water reservoirs. In these structures the water is at the heart of the seismic design, and water does not behave like a floor slab or the contents of a building.",
+    "## Defining the Water as Mass Is Not Enough",
+    "The obvious first step is to add the weight of the water to the model as extra mass, so that the program takes it into account. But the water is then treated as a solid mass stuck to the walls and the base, moving exactly as the structure does. That is not what happens.",
+    "During an earthquake, part of the water moves with the tank, while the water near the free surface sloshes at its own, much slower rhythm. These two parts transfer different forces to the structure, act at different heights and do not reach their peaks at the same moment. Modelling the water as a single block of mass can misrepresent both the total force and the way it is distributed over the walls. We described these two components in an earlier note, Hydrodynamic Effects in Water-Retaining Structures.",
+    "## How the Force Reaches the Walls",
+    "In a building, earthquake forces are concentrated at floor levels. In a water-retaining structure, the water acts on the walls as a pressure spread over their surface, and that pressure follows a particular distribution over the wall height. Walls, base slab and wall-to-base joints are designed for it. The additional water pressures caused by the earthquake are therefore calculated separately and applied to the model as loads. The building-type seismic force the program generates on its own does not replace them.",
+    "## Different Expectations, Different Factors",
+    "Building codes accept that a structure will be damaged in a controlled way in a strong earthquake, dissipating energy as it does so, and set the analysis factors accordingly. A water-retaining structure, on the other hand, is expected to go on holding water after the earthquake. Codes written for these structures, such as ACI 350.3, therefore define factors and damping values that differ from those in building codes. Sloshing depends on the oscillation of the water itself rather than the structure, so it is treated separately.",
+    "Beyond this, the design of buried structures also considers the increase in earth pressure during an earthquake, the effect of vertical ground acceleration on water pressure, and the waves that sloshing produces at the water surface. Those waves directly affect the freeboard left in the tank and, where there is one, the design of the roof.",
+    "## Software Is a Tool",
+    "None of this means analysis software is of no use for water-retaining structures. It remains the basic tool. The difference lies in what is given to the program and how. The seismic effect of the water is calculated separately to the relevant code, transferred to the model correctly, and the results are read with that in mind. A model set up out of habit from building design may not reflect how a water-retaining structure actually behaves in an earthquake.",
+    "At Vektörel Yapı, we carry out the seismic design of water-retaining structures in treatment plants to TBDY 2018, ACI 350.3 and the other codes that apply to each project's location and specification. The model shown is the aeration basin (500 m³/day) at Manisa Metropolitan Municipality's Uzunburun Solid Waste Facility."
+   ]
+  }
  }
 ];
