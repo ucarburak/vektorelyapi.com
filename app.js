@@ -21,6 +21,7 @@
       notesLead: "Su tutan yapılar, betonarme ve çelik yapıların tasarımına dair kısa ve genel notlar.",
       readMore: "Devamını Oku",
       notesOther: "Diğer Teknik Notlar",
+      projectNotes: "Bu Projeyle İlgili Teknik Notlar",
       allNotes: "Tüm Teknik Notlar",
       noteRelated: "İlgili Proje",
       months: ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
@@ -218,6 +219,7 @@
       notesLead: "Short, general notes on the design of water-retaining, reinforced concrete and steel structures.",
       readMore: "Read More",
       notesOther: "More Technical Notes",
+      projectNotes: "Technical Notes on This Project",
       allNotes: "All Technical Notes",
       noteRelated: "Related Project",
       months: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
@@ -973,6 +975,8 @@
     var descBlock = dsc || svcLink ? '<div class="p-desc">' + (dsc ? "<p>" + (p.desc ? "" : '<b class="draft-tag">' + (lang === "tr" ? "Taslak" : "Draft") + "</b> ") + esc(L(dsc)) + "</p>" : "") + svcLink + "</div>" : "";
     var pending = p.pending ? '<div class="pending"><strong>' + esc(x.pendingTitle) + "</strong><ul>" + p.pending.map(function (q) { return "<li>" + esc(L(q)) + "</li>"; }).join("") + "</ul></div>" : "";
     var related = P.filter(function (q) { return q.cat === p.cat && q.slug !== p.slug && q.images.length; }).slice(0, 3);
+    // Bu projeyi "related" olarak gösteren teknik notlar (en yeni önce; Arapçada notlar yok).
+    var pNotes = lang === "ar" ? [] : N.filter(function (n) { return n.related === p.slug; }).sort(byNewest).slice(0, 3);
 
     return hero + strip +
       '<section class="block block-tight" style="padding-top:64px"><div class="wrap project-grid"><div class="p-main">' + gallery + descBlock + "</div>" +
@@ -980,11 +984,13 @@
       rows.map(function (r) { return '<tr><th scope="row">' + esc(x.facts[r[0]] || r[0]) + "</th><td" + (r[0] === "capacity" || r[0] === "structures" || r[0] === "plants" || r[0] === "area" || r[0] === "steel" ? ' class="num"' : "") + ">" + esc(r[1]) + "</td></tr>"; }).join("") +
       '</tbody></table><a class="btn btn-accent" href="' + waLink(x.waSimilar(title)) + '" target="_blank" rel="noopener">' + esc(x.askSimilar) + "</a></div>" + pending + "</aside></div>" +
       '<div class="wrap"><div class="pn"><a href="' + href("p-" + prev.slug) + '"><span>' + esc(x.prev) + "</span>" + esc(TC(L(prev.title))) + '</a><a class="pn-next" href="' + href("p-" + next.slug) + '"><span>' + esc(x.next) + "</span>" + esc(TC(L(next.title))) + "</a></div></div></section>" +
+      (pNotes.length ? '<section class="block block-tight"><div class="wrap">' + sectionHead(x.projectNotes, "", '<a class="arrow" href="' + href("notes") + '">' + esc(TC(x.allNotes)) + "</a>") + '<div class="notes-list">' + pNotes.map(noteCard).join("") + "</div></div></section>" : "") +
       (related.length ? '<section class="block" style="padding-top:24px"><div class="wrap">' + sectionHead(x.relatedTitle, "", '<a class="arrow" href="' + href("projects-" + p.cat) + '">' + esc(TC(x.allProjects)) + "</a>") + '<div class="grid">' + related.map(card).join("") + "</div></div></section>" : "") +
       ctaBlock();
   }
 
   // Teknik notlar
+  function byNewest(a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }
   function fmtDate(d) { var m = d.split("-"), x = lang === "ar" ? T.en : t(); return parseInt(m[2], 10) + " " + x.months[parseInt(m[1], 10) - 1] + " " + m[0]; }
   function noteMeta(n) { var x = lang === "ar" ? T.en : t(); return '<span class="note-meta">' + (n.draft ? '<b class="draft-tag">' + (lang === "tr" ? "Taslak" : "Draft") + "</b> " : "") + esc(TC(x.cats[n.cat])) + " · " + esc(fmtDate(n.date)) + "</span>"; }
   // h: başlık düzeyi (liste sayfasında üstte h2 olmadığı için h2, bölüm içinde h3); eager: ilk kart hemen yüklensin.
@@ -1028,7 +1034,8 @@
       return b.indexOf("## ") === 0 ? "<h2>" + esc(TC(b.slice(3))) + "</h2>" : "<p>" + esc(b) + "</p>";
     }).join("");
     var rel = null; P.forEach(function (q) { if (q.slug === n.related) rel = q; });
-    var others = N.filter(function (q) { return q.slug !== n.slug; }).slice(0, 3);
+    // Diğer notlar: önce aynı alandaki notlar, sonra diğerleri; her grupta en yeni önce.
+    var others = N.filter(function (q) { return q.slug !== n.slug; }).sort(function (a, b) { return (a.cat === n.cat ? 0 : 1) - (b.cat === n.cat ? 0 : 1) || byNewest(a, b); }).slice(0, 3);
     return '<section class="page-head"><div class="wrap article"><a class="back" href="' + href("notes") + '">' + esc(TC(x.allNotes)) + "</a>" +
       "<div>" + noteMeta(n) + "</div><h1>" + esc(TC(L(n.title))) + '</h1><p class="lead">' + esc(L(n.summary)) + "</p></div></section>" +
       '<section class="block block-tight"><div class="wrap article">' +

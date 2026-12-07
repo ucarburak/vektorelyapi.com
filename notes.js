@@ -45,6 +45,7 @@ window.NOTES = [
  {
   "slug": "tbdy-2018-statik-projeye-nasil-yansir",
   "date": "2026-11-20",
+  "updated": "2026-12-07",
   "cat": "rc",
   "image": {
    "src": "sakran-2.jpg",
@@ -56,38 +57,52 @@ window.NOTES = [
   },
   "related": "aliaga-sakran-konut",
   "title": {
-   "tr": "Deprem Yönetmeliği (TBDY 2018) Statik Projeye Nasıl Yansır?",
-   "en": "How the Turkish Seismic Code (TBDY 2018) Shapes a Structural Design"
+   "tr": "TBDY 2018 Deprem Yönetmeliği Statik Projeye Nasıl Yansır?",
+   "en": "TBDY 2018 Turkish Building Earthquake Code: How It Shapes Structural Design"
   },
   "summary": {
-   "tr": "Türkiye Bina Deprem Yönetmeliği'nin statik projede hangi kararları etkilediğine genel bir bakış.",
-   "en": "A general look at the design decisions influenced by the Turkish Building Earthquake Code."
+   "tr": "Türkiye Bina Deprem Yönetmeliği'nin (TBDY 2018) statik projede belirlediği kararlara genel bir bakış: deprem tehlikesi, zemin, bina sınıfları, taşıyıcı sistem ve mevcut binalar.",
+   "en": "A general overview of how the Turkish Building Earthquake Code (TBDY 2018) shapes structural design: seismic hazard, ground conditions, building classes, structural systems and existing buildings."
   },
   "body": {
    "tr": [
-    "Türkiye Bina Deprem Yönetmeliği (TBDY 2018), 1 Ocak 2019'dan bu yana yeni binaların deprem hesabında ve mevcut binaların değerlendirilmesinde uygulanan temel yönetmeliktir. Betonarme tasarım kuralları için TS 500 ile birlikte kullanılır. Bu notta yönetmeliğin statik projeye nasıl yansıdığını genel hatlarıyla ele alıyoruz.",
-    "## Konuma Özgü Deprem Tehlikesi",
-    "TBDY 2018 ile birlikte deprem tehlikesi il ya da bölge bazında değil, yapının bulunduğu konuma göre tanımlanmaktadır. Tasarımda kullanılan deprem etkileri, AFAD'ın Türkiye Deprem Tehlike Haritası'ndan yapının koordinatlarına göre elde edilir. Bu nedenle birbirine yakın yapılar için de farklı tasarım değerleri söz konusu olabilir.",
+    "Türkiye Bina Deprem Yönetmeliği, kısa adıyla TBDY 2018, 18 Mart 2018'de Resmî Gazete'de yayımlandı ve 1 Ocak 2019'da yürürlüğe girdi. 2007 tarihli Deprem Bölgelerinde Yapılacak Binalar Hakkında Yönetmelik'in yerini aldı. Bugün yeni bir binanın deprem hesabı da, mevcut bir binanın değerlendirilmesi de bu yönetmeliğe göre yapılıyor; betonarme tasarım kurallarında TS 500 ile birlikte kullanılıyor. Bu notta yönetmeliğin bir statik projeye nerelerde dokunduğunu genel hatlarıyla anlatıyoruz.",
+    "## Deprem Tehlikesi Artık Konuma Göre Belirleniyor",
+    "Eski yönetmelikte ülke beş deprem bölgesine ayrılmıştı ve aynı bölgedeki yapılar için aynı tehlike esas alınıyordu. TBDY 2018 ile bu yaklaşım değişti. Tasarımda kullanılan deprem etkileri artık AFAD'ın Türkiye Deprem Tehlike Haritası'ndan, yapının koordinatlarına göre alınıyor. Bu yüzden birbirine yakın iki parselde bile tasarım değerleri farklı çıkabiliyor.",
     "## Zemin Koşulları",
-    "Yerel zemin sınıfı, yapıya etkiyen deprem kuvvetlerinin büyüklüğünü doğrudan etkiler. Bu nedenle zemin etüdü raporu, statik projenin başlangıç verilerinden biridir. Zemin özellikleri temel sisteminin seçiminde de belirleyici rol oynar.",
-    "## Bina Sınıflandırması ve Taşıyıcı Sistem",
-    "Yönetmelik binaları kullanım amacına, yüksekliğine ve bulundukları yerin deprem tehlikesine göre sınıflandırır. Bu sınıflar; uygulanacak hesap yöntemini, taşıyıcı sistemden beklenen süneklik düzeyini ve kullanılabilecek sistem türlerini belirler. Çerçeve, perde ya da ikisinin birlikte kullanıldığı taşıyıcı sistemlerden hangisinin seçileceği bu çerçevede değerlendirilir.",
+    "Yapının oturduğu zemin, deprem kuvvetlerinin büyüklüğünü doğrudan etkiler. Zemin etüdü raporu bu yüzden statik projenin ilk girdilerinden biridir; temel sistemini seçerken de belirleyici olur.",
+    "## Bina Sınıfları: BKS, DTS ve BYS",
+    "Yönetmelik her binayı üç ayrı sınıfla tanımlar. Bina Kullanım Sınıfı (BKS) binanın ne amaçla kullanılacağına bakar. Deprem Tasarım Sınıfı (DTS), kullanım sınıfını konumun deprem tehlikesiyle birlikte değerlendirir. Bina Yükseklik Sınıfı (BYS) ise binanın yüksekliğine göre belirlenir. Hangi hesap yönteminin uygulanacağı, taşıyıcı sistemden ne kadar süneklik beklendiği ve hangi sistem türlerinin kullanılabileceği bu üç sınıfa göre ortaya çıkar.",
+    "## Taşıyıcı Sistem Seçimi",
+    "Çerçeveli bir sistem mi, perdeli bir sistem mi, yoksa ikisinin birlikte çalıştığı bir sistem mi kullanılacağı bu sınıflar içinde değerlendirilir. Seçimde binanın kullanımı, açıklıklar ve mimari düzen de rol oynar.",
     "## Projeye Yansıması",
-    "Bu kararlar sonunda kolon ve perde boyutlarına, donatı miktarlarına ve donatı detaylarına yansır. Yönetmelik ayrıca yapının deprem altındaki yer değiştirmelerine ve planda ya da düşeyde düzensizliklere ilişkin kontroller tanımlar. Mimari tasarımın erken aşamada statik projeyle birlikte ele alınması, bu kontrollerin daha dengeli bir taşıyıcı sistemle sağlanmasına yardımcı olur.",
-    "Mevcut binalar için ise yönetmeliğin 15. bölümü, deprem performansının değerlendirilmesini ve gerektiğinde güçlendirme tasarımını kapsar.",
+    "Bütün bu kararlar sonunda kolon ve perde boyutlarında, donatı miktarlarında ve detaylarda karşılık bulur. Yönetmelik ayrıca yapının deprem sırasında ne kadar yer değiştireceğini ve planda ya da düşeyde düzensizlik olup olmadığını kontrol eder. Mimari proje ile statik proje erken aşamada birlikte ele alındığında bu kontrolleri daha dengeli bir taşıyıcı sistemle sağlamak mümkün olur.",
+    "## Betonarme ve Çelik Binalar",
+    "Betonarme binalara ilişkin deprem tasarım kuralları yönetmeliğin 7. bölümünde, çelik binalara ilişkin kurallar ise 9. bölümünde yer alır. Çelik yapılarda eleman ve birleşim tasarımı, bu kurallarla birlikte ÇYTHYE 2018'e göre yapılır.",
+    "## Mevcut Binalar: Performans Değerlendirmesi ve Güçlendirme",
+    "Yönetmeliğin 15. bölümü mevcut binalarla ilgilidir. Değerlendirme, binanın bugünkü durumunu yerinde incelemekle başlar. Toplanan bilgilerle bir hesap modeli kurulur ve binanın hedeflenen performansı sağlayıp sağlamadığına bakılır. Sağlamıyorsa güçlendirme projesi de aynı bölümün kurallarına göre hazırlanır.",
+    "## Su Tutan Yapılar",
+    "Arıtma tesislerindeki havuzlar ve depolar gibi su tutan yapılarda deprem hesabı bir binanınkinden farklıdır. Deprem sırasında suyun perdelere yaptığı ek basınçlar, yani hidrodinamik basınçlar, ayrıca hesaplanır. Bu konuyu Teknik Notlar bölümündeki ayrı yazılarımızda anlattık.",
     "Vektörel Yapı olarak betonarme yapıların statik projelerini TBDY 2018 ve TS 500'e göre hazırlıyor, mevcut yapılarda performans analizi ve güçlendirme projeleri yürütüyoruz. Görseldeki model, Aliağa'daki Şakran konut projesine aittir."
    ],
    "en": [
-    "The Turkish Building Earthquake Code (TBDY 2018) has been the main code for the seismic design of new buildings and the assessment of existing ones in Türkiye since 1 January 2019. It is used together with TS 500 for reinforced concrete design rules. This note gives a general outline of how the code shapes a structural design.",
-    "## Site-Specific Seismic Hazard",
-    "Under TBDY 2018, seismic hazard is defined for the building's own location rather than by province or zone. The seismic actions used in design are obtained from the AFAD Turkish Earthquake Hazard Map using the coordinates of the site. Buildings close to each other may therefore have different design values.",
+    "TBDY 2018 (Türkiye Bina Deprem Yönetmeliği), the Turkish Building Earthquake Code, was published in the Official Gazette on 18 March 2018 and came into force on 1 January 2019, replacing the 2007 Turkish seismic code. Today it governs both the seismic design of new buildings and the assessment of existing ones in Türkiye, and it is used alongside TS 500 for reinforced concrete design. This note outlines where the code touches a structural design.",
+    "## Seismic Hazard Is Now Defined by Location",
+    "The previous code divided the country into five seismic zones, and buildings in the same zone were designed for the same hazard. TBDY 2018 changed this. Design seismic actions are now taken from the AFAD Turkish Earthquake Hazard Map using the coordinates of the site, so two plots close to each other can still end up with different design values.",
     "## Ground Conditions",
-    "The local soil class directly affects the magnitude of the earthquake forces acting on the structure. The geotechnical report is therefore one of the starting inputs of the structural design, and the soil properties also play a decisive role in the choice of foundation system.",
-    "## Building Classification and Structural System",
-    "The code classifies buildings by occupancy, height and the seismic hazard of the site. These classes determine the analysis method, the expected ductility level of the structural system and the system types that may be used. The choice between frames, shear walls or a combination of both is made within this framework.",
+    "The ground a building sits on directly affects the size of the earthquake forces. That makes the geotechnical report one of the first inputs to a structural design, and it also drives the choice of foundation system.",
+    "## Building Classes: BKS, DTS and BYS",
+    "The code describes every building through three classes. The Building Importance Class (BKS) looks at how the building will be used. The Seismic Design Class (DTS) combines that class with the seismic hazard of the site. The Building Height Class (BYS) depends on the height of the building. Together they decide which analysis method applies, how much ductility is expected of the structural system and which system types may be used.",
+    "## Choosing the Structural System",
+    "Whether to use frames, shear walls or a combination of the two is decided within these classes. The building's use, its spans and the architectural layout also play a part in the choice.",
     "## Effect on the Design",
-    "These decisions are ultimately reflected in the sizes of columns and walls, the amount of reinforcement and its detailing. The code also sets out checks on lateral displacements under earthquake loading and on irregularities in plan and elevation. Considering the architectural design together with the structural design at an early stage helps to meet these checks with a more balanced structural system.",
-    "For existing buildings, Chapter 15 of the code covers the assessment of seismic performance and, where needed, the design of strengthening.",
+    "All of these decisions end up in the sizes of columns and walls, the amount of reinforcement and the detailing. The code also checks how far the structure will move sideways during an earthquake and whether it has irregularities in plan or elevation. When the architectural and structural designs are developed together from an early stage, these checks can be met with a more balanced structural system.",
+    "## Reinforced Concrete and Steel Buildings",
+    "The seismic design rules for reinforced concrete buildings are in Chapter 7 of the code, and those for steel buildings in Chapter 9. In steel structures, members and connections are designed to these rules together with the Turkish steel design code (ÇYTHYE 2018).",
+    "## Existing Buildings: Performance Assessment and Strengthening",
+    "Chapter 15 deals with existing buildings. The assessment begins with an on-site survey of the building's current condition. An analysis model is built from what is found and used to check whether the building meets its target performance. If it does not, the strengthening design is prepared under the same chapter.",
+    "## Water-Retaining Structures",
+    "The seismic design of water-retaining structures, such as the basins and tanks of treatment plants, differs from that of buildings. The additional pressures the water exerts on the walls during an earthquake, known as hydrodynamic pressures, are calculated separately. We cover this in separate articles in our Technical Notes.",
     "At Vektörel Yapı, we prepare the structural design of reinforced concrete buildings to TBDY 2018 and TS 500, and carry out performance assessment and strengthening projects for existing buildings. The model shown is from the Şakran residential building in Aliağa."
    ]
   }
