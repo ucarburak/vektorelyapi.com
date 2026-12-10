@@ -309,5 +309,55 @@ window.NOTES = [
     "At Vektörel Yapı, we carry out the seismic design of water-retaining structures in treatment plants to TBDY 2018, ACI 350.3 and the other codes that apply to each project's location and specification. The model shown is the aeration basin (500 m³/day) at Manisa Metropolitan Municipality's Uzunburun Solid Waste Facility."
    ]
   }
+ },
+ {
+  "slug": "derzle-bolunen-yapilar",
+  "date": "2026-12-10",
+  "cat": "rc",
+  "image": {
+   "src": "derz-1.jpg",
+   "alt": {
+    "tr": "İnşaat aşamasında betonarme havuz perdeleri ve taban plakları",
+    "en": "Reinforced concrete basin walls and base slabs under construction"
+   }
+  },
+  "title": {
+   "tr": "Derzle Bölünen Yapılar: Her Blok Kendi Başına Bir Yapıdır",
+   "en": "Structures Divided by Joints: Each Block Is a Structure of Its Own"
+  },
+  "summary": {
+   "tr": "Genleşme derzi yapıyı yalnızca fiziksel olarak ayırmaz. Derzle ayrılan her bölüm, taşıyıcı sistemi, deprem davranışı ve temeliyle ayrı bir yapı gibi tasarlanır.",
+   "en": "An expansion joint does more than physically separate a structure. Each part it creates is designed as a structure of its own, with its own lateral system, seismic behaviour and foundation."
+  },
+  "body": {
+   "tr": [
+    "Uzun bir atölye, geniş bir depo ya da birkaç hazneden oluşan bir arıtma havuzu çoğu zaman tek parça yapılmaz. Sıcaklık değişimi, rötre ve zemindeki farklı oturmaların etkisini sınırlamak için yapı genleşme derzleriyle bölümlere ayrılır. Derzin yeri çizimde ince bir çizgidir, ama statik açıdan sonucu büyüktür: o çizginin iki yanı artık birbirine yaslanamaz.",
+    "## Her Blok Kendi Ayakları Üzerinde Durur",
+    "Derzle ayrılan her blok, yatay yükleri kendi taşıyıcı sistemiyle karşılamak zorundadır. Tek parça bir yapıda bir bölümün eksik kalan rijitliğini komşu bölüm tamamlayabilir. Derzden sonra bu destek ortadan kalkar. Bu yüzden her blokta deprem ve rüzgâr kuvvetlerini temele aktaracak perde, çerçeve ya da çapraz düzeni ayrı ayrı kurulur. Blokların biçimi ve rijitlik dağılımı da ayrı ayrı değerlendirilir. Yapının bütününde dengeli görünen bir plan, bölündüğünde dengesiz bloklar ortaya çıkarabilir.",
+    "## Derz Aralığı ve Çarpışma",
+    "Deprem sırasında komşu bloklar birbirinden bağımsız ve farklı biçimde salınır. Aradaki boşluk yeterli değilse bloklar birbirine çarpar ve tasarımda öngörülmeyen kuvvetler oluşur. TBDY 2018 bu nedenle bloklar arasında bırakılacak boşluğu blokların yer değiştirmelerine bağlar. Derz aralığı yalnız sıcaklık hareketine göre değil, depremdeki yer değiştirmeye göre de belirlenir.",
+    "## Hesap Modeli",
+    "Derzle ayrılan bloklar hesapta da ayrı yapılar olarak ele alınır. Tek bir model içinde bırakıldıklarında aralarındaki bağlantının gerçekte olmayan bir etkileşim yaratmaması gerekir. Temel ise ayrı ayrı ya da ortak olabilir. Ortak bir temel, üst yapıda ayrılmış blokları alttan birbirine bağlar ve farklı oturmaları birlikte karşılar. Ayrı temeller ise blokların oturmalarının da birbirinden bağımsız olmasına izin verir. Hangisinin seçileceği zemin koşullarına ve blokların yüklerine göre belirlenir.",
+    "## Su Tutan Yapılarda Derzin Yanındaki Perde",
+    "Su tutan yapılarda derz, perdenin davranışını da değiştirir. Sürekli bir perdede yükler komşu bölüme de dağılır. Derzde biten bir perde kenarı ise serbest kalır ve aynı su basıncı altında farklı çalışır. Hazneler derzle ayrıldığında bir bölümün dolu, yanındakinin boş olduğu durumlar ayrıca kontrol edilir. Bakım için tek bir hazne boşaltıldığında komşu haznenin su basıncı derz perdesine tek yandan etkir.",
+    "## Derzden Geçen Her Şey",
+    "Derz yalnız taşıyıcı sistemi ilgilendirmez. Derzi geçen borular, kanallar, servis köprüleri, kablo tavaları ve çelik yapılarda vinç yolları iki bloğun farklı hareketine uyum sağlayacak biçimde düzenlenir. Bu, statik projenin mekanik ve proses projeleriyle birlikte ele alınması gereken noktalardan biridir.",
+    "Vektörel Yapı olarak derzle bölünen yapılarda her bloğu taşıyıcı sistemi, deprem davranışı ve temeliyle ayrı ayrı tasarlıyor, derz düzenini diğer disiplinlerle birlikte değerlendiriyoruz. Görselde inşaat aşamasındaki betonarme havuz perdeleri ve taban plakları görülüyor."
+   ],
+   "en": [
+    "A long workshop, a large warehouse or a treatment basin made up of several tanks is rarely built as one piece. To limit the effects of temperature change, shrinkage and differential settlement, the structure is divided into parts by expansion joints. On the drawing a joint is a thin line, but structurally it matters a great deal: the two sides of that line can no longer lean on each other.",
+    "## Each Block Stands on Its Own",
+    "Every block separated by a joint has to resist lateral loads with its own structural system. In a continuous structure, a neighbouring part can make up for stiffness that one part lacks. Once the joint is introduced, that support is gone. Each block therefore needs its own arrangement of walls, frames or bracing to carry earthquake and wind forces down to the foundation. The shape and stiffness distribution of each block are assessed separately, too. A plan that looks well balanced as a whole can produce unbalanced blocks once it is divided.",
+    "## Joint Width and Pounding",
+    "During an earthquake, neighbouring blocks sway independently and differently. If the gap between them is too small, they strike each other and generate forces the design never allowed for. This is why TBDY 2018 relates the gap between blocks to their displacements. The joint width is set not only by thermal movement but also by seismic displacement.",
+    "## The Analysis Model",
+    "Blocks separated by a joint are treated as separate structures in the analysis as well. If they are kept in a single model, the connection between them must not create an interaction that does not exist in reality. The foundation may be separate or shared. A shared foundation ties blocks that are separated above ground together at the base and resists differential settlement as a whole. Separate foundations allow the blocks to settle independently. Which is chosen depends on the ground conditions and the loads on each block.",
+    "## The Wall Next to the Joint in Water-Retaining Structures",
+    "In water-retaining structures, a joint also changes how the wall behaves. In a continuous wall, loads are shared with the adjoining part. A wall edge that stops at a joint is free, and it works differently under the same water pressure. When tanks are separated by a joint, cases where one compartment is full and the next is empty are checked separately. When a single tank is emptied for maintenance, the water pressure of the neighbouring tank acts on the joint wall from one side only.",
+    "## Everything That Crosses the Joint",
+    "A joint is not only a matter for the structural system. Pipes, channels, service bridges, cable trays and, in steel buildings, crane rails that cross the joint are detailed to accommodate the different movements of the two blocks. This is one of the points where the structural design has to be coordinated with the mechanical and process designs.",
+    "At Vektörel Yapı, we design each block of a structure divided by joints separately, with its own structural system, seismic behaviour and foundation, and we coordinate the joint layout with the other disciplines. The image shows reinforced concrete basin walls and base slabs under construction."
+   ]
+  }
  }
 ];

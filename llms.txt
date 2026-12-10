@@ -46,6 +46,7 @@
 
 ## Technical Notes
 
+- [Structures Divided by Joints: Each Block Is a Structure of Its Own](https://www.vektorelyapi.com/en/technical-notes/derzle-bolunen-yapilar/): An expansion joint does more than physically separate a structure. Each part it creates is designed as a structure of its own, with its own lateral system, seismic behaviour and foundation.
 - [Seismic Analysis in Treatment Plants: Why Water-Retaining Structures Are Not Analysed Like Buildings](https://www.vektorelyapi.com/en/technical-notes/aritma-tesislerinde-deprem-hesabi/): Structural analysis software sets up seismic analysis for buildings. In water-retaining structures, even defining the water as mass in the model is not enough on its own.
 - [Steel or Concrete: Which Performs Better in an Earthquake?](https://www.vektorelyapi.com/en/technical-notes/celik-mi-betonarme-mi-depremde-hangisi-daha-dayanikli/): The question we hear most when choosing a structural system. Steel and concrete buildings designed to the code and built as designed are aimed at the same level of seismic safety.
 - [Why Crack Control Matters in Water-Retaining Concrete Structures](https://www.vektorelyapi.com/en/technical-notes/su-tutan-yapilarda-catlak-kontrolu/): A general look at why cracks form in water-retaining concrete structures and why design treats them as a separate concern.
