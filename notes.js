@@ -200,6 +200,56 @@ window.NOTES = [
   }
  },
  {
+  "slug": "ekipman-ve-makine-temelleri",
+  "date": "2026-12-17",
+  "cat": "rc",
+  "image": {
+   "src": "kosk-2.jpg",
+   "fit": "contain",
+   "alt": {
+    "tr": "Şişecam Kırklareli AG köşk temeli analiz sonucu",
+    "en": "Şişecam Kırklareli LV kiosk foundation, analysis result"
+   }
+  },
+  "related": "sisecam-ag-kosk-temeli",
+  "title": {
+   "tr": "Ekipman ve Makine Temelleri: Neden Ayrı Bir Tasarım Gerekir?",
+   "en": "Equipment and Machine Foundations: Why They Need Their Own Design"
+  },
+  "summary": {
+   "tr": "Endüstriyel tesislerde ekipman ve makine temellerini sıradan temellerden ayıran noktaların kısa bir özeti.",
+   "en": "A short overview of what sets equipment and machine foundations apart from ordinary foundations in industrial facilities."
+  },
+  "body": {
+   "tr": [
+    "Endüstriyel tesislerde pompalar, kompresörler, fanlar, jeneratörler, transformatörler ve elektrik köşkleri gibi ekipmanlar genellikle kendi betonarme temelleri üzerine oturur. Bu temeller ilk bakışta basit bir beton blok gibi görünebilir. Ancak ekipmanın güvenli ve sorunsuz çalışması için ayrı bir tasarım gerektirir. Tesisin üretim sürekliliği de çoğu zaman bu ekipmanlara bağlıdır.",
+    "## Sıradan Bir Temelden Farkı",
+    "Bina temelleri çoğunlukla yapının kendi ağırlığını, kullanım yüklerini ve deprem etkilerini zemine aktarır. Ekipman temellerinde bunlara ekipmanın çalışmasından doğan etkiler eklenir. Dönen ya da titreşen makineler temele tekrarlı yükler aktarır. Bazı ekipmanlar ise montaj, bakım ya da beklenmedik duruşlar sırasında farklı yükler oluşturur.",
+    "Bu temellerde dayanım kadar kullanılabilirlik de önemlidir. Temeldeki küçük oturmalar ya da dönmeler, ekipmanın hizasını bozabilir ve çalışmasını etkileyebilir. Titreşimler ise çevredeki yapılara, boru hatlarına ve diğer ekipmanlara iletilebilir. Bu nedenle ekipman temellerinde hem taşıma gücü hem de temelin ekipmanla birlikte davranışı ele alınır.",
+    "Elektrik köşkleri ve transformatörler gibi ekipmanlarda ise kablo girişleri, bakım erişimi ve çevre düzenlemesi, temelin biçimini belirleyen etkenler arasındadır.",
+    "## Tasarımın Girdileri",
+    "Ekipman temeli tasarımının başlangıç verilerinin önemli bir kısmı ekipman üreticisinden gelir. Ekipmanın ağırlığı, çalışma yükleri, bağlantı noktaları ve ankraj ayrıntıları bunların başındadır. Zemin etüdü raporu, temel türünün seçiminde ve zemin davranışının değerlendirilmesinde belirleyicidir. Tesisin yerleşimi, komşu temeller, kablo ve boru geçişleri de tasarımı etkiler. Bu bilgilerin tasarımın başında eksiksiz toplanması, sonradan yapılacak değişiklikleri azaltır.",
+    "Tasarımda TS 500, TBDY 2018, ACI 318 ve ASCE 7 gibi yönetmelikler, projenin yerine ve şartnamesine göre kullanılır.",
+    "## Projeden Uygulamaya",
+    "Ankraj bulonlarının ve gömülü parçaların yerleri, ekipmanın montajıyla uyumlu olmalıdır. Küçük bir ölçü farkı bile sahada ekipmanın yerine oturmasını zorlaştırabilir. Bu nedenle statik proje, ekipman üreticisinin çizimleriyle birlikte hazırlanır ve tesisin diğer disiplinleriyle eşgüdüm içinde yürütülür. Mevcut bir tesise yeni ekipman eklenirken mevcut yapılar ve altyapı da dikkate alınır. Beton dökümünden önce ankraj yerlerinin sahada kontrol edilmesi de uygulamanın bir parçasıdır.",
+    "Vektörel Yapı olarak endüstriyel tesislerde ekipman ve makine temellerinin statik projelerini hazırlıyoruz. Görseldeki analiz modeli, Şişecam Kırklareli AG Köşk Temeli projesine aittir."
+   ],
+   "en": [
+    "In industrial facilities, equipment such as pumps, compressors, fans, generators, transformers and electrical kiosks usually sits on its own reinforced concrete foundation. At first sight these foundations may look like simple concrete blocks. In practice, they need a design of their own if the equipment is to run safely and without trouble. The continuity of production often depends on this equipment.",
+    "## How They Differ From Ordinary Foundations",
+    "Building foundations mainly carry the self-weight of the structure, imposed loads and seismic actions to the ground. Equipment foundations carry the effects of the equipment's operation as well. Rotating or vibrating machines apply repeated loads to the foundation, and some equipment produces different loads during installation, maintenance or unplanned shutdowns.",
+    "For these foundations, serviceability matters as much as strength. Small settlements or rotations can throw the equipment out of alignment and affect how it runs. Vibrations can also travel to nearby structures, pipework and other equipment. The design therefore looks at both the bearing capacity and the way the foundation and the equipment behave together.",
+    "For electrical kiosks and transformers, cable entries, maintenance access and the surrounding layout are among the factors that shape the foundation.",
+    "## Design Inputs",
+    "Much of the starting information for an equipment foundation comes from the equipment manufacturer: the weight of the unit, its operating loads, connection points and anchorage details. The geotechnical report is decisive in choosing the foundation type and assessing how the ground will behave. The plant layout, neighbouring foundations, and cable and pipe routes also shape the design. Gathering this information in full at the outset reduces changes later on.",
+    "Codes such as TS 500, TBDY 2018, ACI 318 and ASCE 7 are used as each project's location and specification require.",
+    "## From Design to Site",
+    "The positions of anchor bolts and embedded items must match the installation of the equipment. Even a small dimensional difference can make it hard to set the unit in place on site. The structural design is therefore prepared together with the manufacturer's drawings and coordinated with the other disciplines on the plant. When new equipment is added to an existing facility, the existing structures and services are taken into account as well. Checking anchor positions on site before the concrete is poured is also part of the work.",
+    "At Vektörel Yapı, we prepare structural designs for equipment and machine foundations in industrial facilities. The analysis model shown is from the Şişecam Kırklareli LV Kiosk Foundation."
+   ]
+  }
+ },
+ {
   "slug": "celik-mi-betonarme-mi-depremde-hangisi-daha-dayanikli",
   "date": "2026-12-02",
   "cat": "steel",
