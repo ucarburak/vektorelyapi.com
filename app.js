@@ -8,7 +8,7 @@
   // Sosyal hesaplar (Burak, 16.11.2026: LinkedIn yalnız şirket sayfası; Instagram az aktif ama olsun). Boş adres görünmez.
   // [ad, adres, kartta görünen değer, simge (tek renk, currentColor)]
   var SOCIAL = [
-    ["LinkedIn", "https://www.linkedin.com/company/87382831/", "Vektörel Yapı",
+    ["LinkedIn", "https://www.linkedin.com/company/vektorelyapi/", "Vektörel Yapı",
       '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2 3.77-2 4.03 0 4.78 2.6 4.78 6V21h-4v-5.2c0-1.25-.03-2.85-1.75-2.85-1.75 0-2.02 1.36-2.02 2.76V21h-4z"/></svg>'],
     ["Instagram", "https://www.instagram.com/vektorelyapi/", "@vektorelyapi",
       '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>']
