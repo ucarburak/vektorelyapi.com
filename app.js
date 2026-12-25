@@ -638,6 +638,74 @@
       .replace(/(\d)\s*m\b/g, "$1 م").replace(/(\d)\s*t$/, "$1 طن");
   }
 
+  // Yapı sayfaları (Burak, 25.12.2026): belirli bir yapıyı arayanlar için, hizmet sayfasının altında. Menüde, ana sayfada ve
+  // Hizmetler listesinde yok; yalnız üst hizmet sayfasındaki "from" maddesinden bağlanır. TR/EN (Arapçası yok).
+  // SUB_DRAFT true iken yalnız önizlemede görünür. Burak 25.12.2026'da onayladı, yayında (false).
+  // Yerel yayın denemesi: node tools/build.js <klasör> --alt
+  var SUB_DRAFT = false;
+  T.tr.subHead = { need: "Tasarıma Başlarken Gereken Bilgiler", give: "Teslim Ettiğimiz Belgeler", ref: "Referans Projeler" };
+  T.en.subHead = { need: "What We Need To Start", give: "What We Deliver", ref: "Reference Projects" };
+  T.tr.subPages = {
+    tank: {
+      from: "Temiz su ve proses tankları",
+      title: "Su Deposu Statik Proje",
+      lead: "Betonarme içme suyu depoları, temiz su ve proses tankları ile pompa istasyonları için statik hesap ve uygulama projesi.",
+      meta: "Su deposu statik projesi: betonarme içme suyu depoları, gömülü hazneler, proses tankları ve pompa istasyonları. Referans: Libya Suluq, 20.000 m³ temiz su deposu.",
+      intro: [
+        "İçme suyu depolarının, arıtma tesislerindeki temiz su ve proses tanklarının ve bunlara bağlı pompa istasyonlarının betonarme statik projesini hazırlıyoruz. Libya'nın Suluq kentindeki 20.000 m³ kapasiteli temiz su deposu ve pompa istasyonu bu alandaki referans projemiz.",
+        "Bir su deposunda yalnız dayanım yetmez; yapının suyu tutması ve uzun yıllar hizmet vermesi de gerekir. Bu yüzden perdelerde ve temelde çatlak kontrolünü hesabın ana konularından biri olarak ele alıyoruz.",
+        "Deponun dolu ve boş durumlarını ayrı ayrı inceliyoruz. Su basıncını, gömülü depolarda toprak basıncını ve yeraltı suyunun kaldırma etkisini, deprem sırasında suyun oluşturduğu hidrodinamik etkileri birlikte değerlendiriyoruz."
+      ],
+      list: ["İçme suyu ve temiz su depoları", "Arıtma tesisi proses tankları", "Gömülü ve yarı gömülü hazneler", "Pompa istasyonları", "İhale aşamasında yapısal keşif ve metraj", "Uygulama süresince proje desteği"],
+      need: ["Deponun hacmi, su seviyeleri ve yeri", "Zemin etüdü raporu ve yeraltı suyu seviyesi", "Proses ya da mekanik yerleşim ve boru geçişleri", "Varsa işverenin teknik şartnamesi"],
+      give: ["Statik hesap raporu", "Kalıp planları ve kesitler", "Donatı planları ve detayları", "Gerektiğinde beton, kalıp ve donatı metrajı"]
+    },
+    shed: {
+      from: "Depo ve atölye yapıları",
+      title: "Çelik Depo ve Atölye Statik Proje",
+      lead: "Çelik konstrüksiyon depo, atölye ve üretim yapıları için statik hesap, birleşim detayları ve uygulama projesi.",
+      meta: "Çelik depo ve atölye statik projesi: statik hesap, birleşim detayları ve uygulama projesi. Referanslar: Aliağa'da 1.080 m² depo, Teknopark İstanbul'da atölye yapısı.",
+      intro: [
+        "Çelik konstrüksiyon depo, atölye ve üretim yapılarının statik projesini hazırlıyoruz. Aliağa'daki 36 × 30 m boyutlarında mobilya deposu, Teknopark İstanbul'daki Novart atölye yapısı ve Aliağa'daki 2.700 m² alanlı ahır yapısı bu alandaki referans projelerimizden.",
+        "Taşıyıcı sistemi yapının açıklığına, yüksekliğine ve kullanımına göre belirliyoruz. Köprülü vinç, raf ve ekipman yükleri, çatı ve cephe kaplaması, kar ve rüzgâr yükleri ile bölgenin deprem tehlikesi tasarımın başında netleşir.",
+        "Çelik yapıda birleşimler elemanlar kadar önemlidir. Birleşim ve ankraj detaylarını projede açıkça gösteriyor, çelik yapının betonarme temellerini aynı projede ele alıyoruz."
+      ],
+      list: ["Depo yapıları", "Atölye ve üretim yapıları", "Köprülü vinçli yapılar", "Çelik yapıların betonarme temelleri", "Birleşim ve ankraj detayları", "Çelik metrajı"],
+      need: ["Yapının ölçüleri, yüksekliği ve yeri", "Kullanım amacı, varsa vinç kapasitesi ve ekipman yükleri", "Mimari proje ya da yerleşim planı", "Zemin etüdü raporu"],
+      give: ["Statik hesap raporu", "Genel yerleşim ve eleman çizimleri", "Birleşim ve ankraj detayları", "Temel planları ve gerektiğinde metraj"]
+    }
+  };
+  T.en.subPages = {
+    tank: {
+      from: "Clean water and process tanks",
+      title: "Structural Design for Water Tanks and Reservoirs",
+      lead: "Structural calculations and construction drawings for reinforced concrete drinking water reservoirs, clean water and process tanks, and pump stations.",
+      meta: "Structural design for reinforced concrete water tanks and reservoirs, buried tanks, process tanks and pump stations. Reference: 20,000 m³ clean water reservoir in Suluq, Libya.",
+      intro: [
+        "We prepare the reinforced concrete design of drinking water reservoirs, clean water and process tanks in treatment plants, and the pump stations connected to them. Our reference project in this field is the 20,000 m³ clean water reservoir and pump station in Suluq, Libya.",
+        "Strength alone is not enough for a water tank: it also has to hold water and stay in service for many years. We therefore treat crack control in the walls and base as one of the main parts of the design.",
+        "We check the tank both full and empty. Water pressure, earth pressure and groundwater uplift on buried tanks, and the hydrodynamic effects of the water during an earthquake are considered together."
+      ],
+      list: ["Drinking water and clean water reservoirs", "Process tanks in treatment plants", "Buried and partly buried tanks", "Pump stations", "Structural quantities at tender stage", "Design support during construction"],
+      need: ["Tank volume, water levels and location", "Geotechnical report and groundwater level", "Process or mechanical layout and pipe penetrations", "The employer's specification, if any"],
+      give: ["Structural calculation report", "Formwork plans and sections", "Reinforcement drawings and details", "Concrete, formwork and reinforcement quantities where needed"]
+    },
+    shed: {
+      from: "Warehouses and workshops",
+      title: "Structural Design for Steel Warehouses and Workshops",
+      lead: "Structural calculations, connection details and construction drawings for steel warehouses, workshops and production buildings.",
+      meta: "Structural design for steel warehouses and workshops: calculations, connection details and construction drawings. References: 1,080 m² warehouse and Teknopark Istanbul workshop.",
+      intro: [
+        "We prepare the structural design of steel warehouses, workshops and production buildings. Our reference projects include a 36 × 30 m furniture warehouse in Aliağa, the Novart workshop at Teknopark Istanbul and a 2,700 m² barn in Aliağa.",
+        "We choose the structural system to suit the span, height and use of the building. Overhead cranes, racking and equipment loads, roof and wall cladding, snow and wind loads, and the seismic hazard of the site are settled at the start of the design.",
+        "In a steel building, connections matter as much as members. We show connection and anchorage details clearly on the drawings and design the reinforced concrete foundations as part of the same project."
+      ],
+      list: ["Warehouses", "Workshops and production buildings", "Buildings with overhead cranes", "Concrete foundations for steel buildings", "Connection and anchorage details", "Steel quantities"],
+      need: ["Building dimensions, height and location", "Intended use, crane capacity and equipment loads, if any", "Architectural drawings or a layout plan", "Geotechnical report"],
+      give: ["Structural calculation report", "General arrangement and member drawings", "Connection and anchorage details", "Foundation drawings, and quantities where needed"]
+    }
+  };
+
   var P = window.PROJECTS || [];
   // Teknik notlar (notes.js), en yeni önce. Arapçası yok: Arapça sayfalar İngilizce nota bağlanır.
   var N = (window.NOTES || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
@@ -688,7 +756,17 @@
     tr: { water: "aritma-tesisi-statik-proje", rc: "betonarme-statik-proje", steel: "celik-yapi-statik-proje" },
     en: { water: "treatment-plant-structural-design", rc: "reinforced-concrete-structural-design", steel: "steel-structural-design" }
   };
+  // Yapı sayfaları (T.*.subPages): üst hizmet, yan görsel, gösterilecek projeler ve notlar.
+  var SUB = {
+    tank: { parent: "water", img: "suluq-tank-1.jpg", projects: ["suluq-temiz-su-tanki", "suluq-aat", "irak-aat"], notes: ["su-tutan-yapilarda-catlak-kontrolu", "su-tutan-yapilarda-hidrodinamik-etkiler", "aritma-tesislerinde-deprem-hesabi"] },
+    shed: { parent: "steel", img: "mobilya-1.jpg", projects: ["aliaga-mobilya-deposu", "novart-atolye", "aliaga-ciftlik-ahir"], notes: ["celik-depo-ve-atolye-yapilarinda-tasiyici-sistem", "celik-mi-betonarme-mi-depremde-hangisi-daha-dayanikli"] }
+  };
+  var SUB_ON = !SITE.static || !SUB_DRAFT || !!SITE.sub;
+  SVC_SEG.tr.tank = "su-deposu-statik-proje"; SVC_SEG.tr.shed = "celik-depo-atolye-statik-proje";
+  SVC_SEG.en.tank = "water-tank-structural-design"; SVC_SEG.en.shed = "steel-warehouse-structural-design";
   SVC_SEG.ar = SVC_SEG.en;
+  // Hizmet ya da yapı sayfasının metni
+  function svcPage(k) { var x = t(); return (x.svcPages && x.svcPages[k]) || (SUB_ON && x.subPages && x.subPages[k]) || null; }
   // Ülke sayfaları (menüde yok, alt bilgiden): görünüm "c-ly", "c-iq"; yayın adresi ve yan görsel.
   var COUNTRY = { ly: "LY", iq: "IQ" };
   var COUNTRY_SEG = {
@@ -897,17 +975,44 @@
       '<section class="block"><div class="wrap">' + servicesBlock(true) + "</div></section>" + approachBlock() + ctaBlock();
   }
 
+  // Hizmet kapsamı maddesi: yapı sayfası olan madde o sayfaya bağlanır.
+  function scopeItem(li, k) {
+    var x = t(), to = null;
+    if (SUB_ON && x.subPages) Object.keys(SUB).forEach(function (q) { if (SUB[q].parent === k && x.subPages[q].from === li) to = q; });
+    return "<li>" + (to ? '<a href="' + href("s-" + to) + '">' + esc(TC(li)) + "</a>" : esc(TC(li))) + "</li>";
+  }
+  function ulist(a) { return '<ul class="svc-list">' + a.map(function (li) { return "<li>" + esc(TC(li)) + "</li>"; }).join("") + "</ul>"; }
+  // Yapı sayfası: üst hizmet sayfasıyla aynı düzen; ek olarak gereken bilgiler ve teslim edilenler.
+  function viewSub(k) {
+    var x = t(), pg = x.subPages[k], c = SUB[k], h = x.subHead, up = x.svcPages[c.parent];
+    var bySlug = function (list, a) { return a.map(function (sl) { return list.filter(function (o) { return o.slug === sl; })[0]; }).filter(Boolean); };
+    var rel = bySlug(P, c.projects), notes = bySlug(N, c.notes);
+    return '<section class="page-head"><div class="wrap"><nav class="crumbs label" aria-label="' + (lang === "en" ? "Breadcrumb" : "Sayfa yolu") + '"><a href="' + href("services") + '">' + esc(x.nav.services) + '</a><span aria-hidden="true">›</span><a href="' + href("s-" + c.parent) + '">' + esc(TC(up.title)) + "</a>" +
+      (SUB_DRAFT && !STATIC ? '<b class="draft-tag">' + (lang === "en" ? "Draft" : "Taslak") + "</b>" : "") + '</nav><h1 class="svc-h1">' + esc(TC(pg.title)) + '</h1><p class="lead">' + esc(pg.lead) + "</p></div></section>" +
+      '<section class="block block-tight"><div class="wrap svc-page"><div class="svc-main">' + pg.intro.map(function (q) { return "<p>" + esc(q) + "</p>"; }).join("") +
+      "<h2>" + esc(TC(x.svcScope)) + "</h2>" + ulist(pg.list) + "<h2>" + esc(TC(h.need)) + "</h2>" + ulist(pg.need) + "<h2>" + esc(TC(h.give)) + "</h2>" + ulist(pg.give) + "</div>" +
+      '<aside class="svc-side"><div class="media svc-img is-model"><img ' + imgAttrs(c.img, SZ.side) + ' alt="' + svcAlt(c.img) + '"></div>' + approachTable(c.parent) + "</aside></div></section>" +
+      (rel.length ? '<section class="block block-tight"><div class="wrap">' + sectionHead(h.ref, "", '<a class="arrow" href="' + href("projects-" + c.parent) + '">' + esc(TC(x.allProjects)) + "</a>") + '<div class="grid">' + rel.map(card).join("") + "</div></div></section>" : "") +
+      (notes.length ? '<section class="block block-tight"><div class="wrap">' + sectionHead(x.svcNotes, "", '<a class="arrow" href="' + href("notes") + '">' + esc(TC(x.allNotes)) + "</a>") + '<div class="notes-list">' + notes.map(noteCard).join("") + "</div></div></section>" : "") +
+      ctaBlock();
+  }
+  function approachTable(k) {
+    var x = t();
+    return '<table class="tblock"><caption>' + esc(TC(x.approachTitle)) + '</caption><thead><tr><th>' + esc(x.approachHead[0]) + "</th><th>" + esc(x.approachHead[1]) + "</th></tr></thead><tbody>" +
+      svcRows(k).map(function (r) { return "<tr><td>" + esc(r[0]) + '</td><td class="code">' + esc(r[1]) + "</td></tr>"; }).join("") + '</tbody></table><p class="svc-note">' + esc(x.approachLead) + "</p>";
+  }
+
   function viewService(k) {
+    if (SUB[k]) return SUB_ON && t().subPages ? viewSub(k) : viewServices();
     var x = t(), s = x.services[k], pg = x.svcPages && x.svcPages[k], im = SVC_IMG[k];
     if (!pg) return viewServices();
     var list = pg.list || s.list, rel = svcProjects(k);
     var notes = N.filter(function (n) { return n.cat === k; });
     var html = '<section class="page-head"><div class="wrap"><a class="label" href="' + href("services") + '">' + esc(x.nav.services) + '</a><h1 class="svc-h1">' + esc(TC(pg.title)) + '</h1><p class="lead">' + esc(pg.lead) + "</p></div></section>" +
       '<section class="block block-tight"><div class="wrap svc-page"><div class="svc-main">' + pg.intro.map(function (q) { return "<p>" + esc(q) + "</p>"; }).join("") +
-      "<h2>" + esc(TC(x.svcScope)) + '</h2><ul class="svc-list">' + list.map(function (li) { return "<li>" + esc(TC(li)) + "</li>"; }).join("") + "</ul></div>" +
+      "<h2>" + esc(TC(x.svcScope)) + '</h2><ul class="svc-list">' + list.map(function (li) { return scopeItem(li, k); }).join("") + "</ul></div>" +
       '<aside class="svc-side"><div class="media svc-img' + (im[1] ? " is-model" : "") + '"><img ' + imgAttrs(im[0], SZ.side) + ' alt="' + svcAlt(im[0]) + '"></div>' +
-      '<table class="tblock"><caption>' + esc(TC(x.approachTitle)) + '</caption><thead><tr><th>' + esc(x.approachHead[0]) + "</th><th>" + esc(x.approachHead[1]) + "</th></tr></thead><tbody>" +
-      svcRows(k).map(function (r) { return "<tr><td>" + esc(r[0]) + '</td><td class="code">' + esc(r[1]) + "</td></tr>"; }).join("") + '</tbody></table><p class="svc-note">' + esc(x.approachLead) + "</p></aside></div></section>";
+      approachTable(k) + "</aside></div></section>";
     if (rel.length) html += '<section class="block block-tight"><div class="wrap">' + sectionHead(x.svcProjects, "", '<a class="arrow" href="' + href("projects-" + k) + '">' + esc(TC(x.allProjects)) + "</a>") + '<div class="grid">' + rel.slice(0, 6).map(card).join("") + "</div></div></section>";
     if (notes.length) html += '<section class="block block-tight"><div class="wrap">' + sectionHead(x.svcNotes, "", '<a class="arrow" href="' + href("notes") + '">' + esc(TC(x.allNotes)) + "</a>") + '<div class="notes-list">' + notes.slice(0, 3).map(noteCard).join("") + "</div></div></section>";
     html += '<section class="block block-tight"><div class="wrap"><span class="label">' + esc(x.svcOther) + '</span><div class="svc-other">' + SVC.filter(function (q) { return q !== k; }).map(function (q) { return '<a class="arrow" href="' + href("s-" + q) + '">' + esc(TC(x.svcPages[q].title)) + "</a>"; }).join("") + "</div></div></section>";
@@ -1143,7 +1248,7 @@
     var x = t(), base = "Vektörel Yapı", title, desc = x.metaDesc;
     if (v === "" || v === "home") title = base + " · " + TC(x.heroTitle);
     else if (v === "services") { if (x.svcMetaTitle) { title = TC(x.svcMetaTitle) + " · " + base; desc = x.svcMetaDesc; } else title = TC(x.servicesTitle) + " · " + base; }
-    else if (v.indexOf("s-") === 0 && x.svcPages && x.svcPages[v.slice(2)]) { title = TC(x.svcPages[v.slice(2)].title) + " · " + base; desc = x.svcPages[v.slice(2)].meta; }
+    else if (v.indexOf("s-") === 0 && svcPage(v.slice(2))) { var sp = svcPage(v.slice(2)); title = TC(sp.title) + " · " + base; desc = sp.meta; }
     else if (v === "projects" || v.indexOf("projects-") === 0) { var c = v.split("-")[1]; title = (c ? TC(x.cats[c]) + " · " : "") + TC(x.projectsTitle) + " · " + base; }
     else if (v.indexOf("p-") === 0) {
       var p = null; P.forEach(function (q) { if (q.slug === v.slice(2)) p = q; });
@@ -1192,7 +1297,7 @@
   // Yayın sürümü üreticisi (tools/build.js) için: DOM'a dokunmadan sayfa parçalarını verir.
   if (SITE.prerender) {
     SITE.api = {
-      P: P, N: N, T: T, SVC: SVC, pathFor: pathFor, TC: TC, L: L, keyFact: keyFact, img: img, MAIL: MAIL, PHONE: PHONE,
+      P: P, N: N, T: T, SVC: SVC, SUB: SUB, SUBS: SUB_ON ? Object.keys(SUB) : [], pathFor: pathFor, TC: TC, L: L, keyFact: keyFact, img: img, MAIL: MAIL, PHONE: PHONE,
       page: function (v, l) {
         lang = l;
         var r = viewFor(v);
