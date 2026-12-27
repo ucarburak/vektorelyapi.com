@@ -149,12 +149,12 @@
       pendingTitle: "Sizden Beklenen Bilgi",
       prev: "Önceki Proje", next: "Sonraki Proje",
       aboutTitle: "Hakkımızda",
+      aboutHeads: ["Firmamız", "Çalışma Alanlarımız", "Çalışma Biçimimiz"],
       about: [
-        "Vektörel Yapı Proje Mühendislik olarak İzmir'den statik proje ve mühendislik hizmeti veriyoruz. Betonarme ve çelik yapıların statik hesabını ve uygulama projesini hazırlıyor, ihale aşamasında yüklenicilere mühendislik desteği sağlıyoruz. En derin uzmanlık alanımız su tutan yapılar ve arıtma tesisleri.",
-        "Türkiye'de belediye, organize sanayi bölgesi ve sanayi tesisi projelerinde; Libya ve Irak'ta yüklenici ve proses firmalarıyla tesis projelerinde çalışıyoruz. Su tutan yapılarda deprem etkisini, hidrodinamik basıncı ve çatlak kontrolünü Türk ve uluslararası yönetmeliklere göre hesaplıyoruz.",
-        "Yapısal modeli, hesabı ve uygulama çizimlerini her aşamada birbiriyle karşılaştırarak kontrol ediyoruz. Geoteknik, mimari ve proses disiplinleriyle eşgüdüm içinde çalışıyor, teslim ettiğimiz projeyi uygulama süresince destekliyoruz."
-      ],
-      aboutPending: ["Kurucu fotoğrafı", "Mesleki deneyim yılı ve geçmiş", "Oda sicil numarası (yayınlamak isterseniz)"],
+        "Vektörel Yapı Proje Mühendislik olarak yaklaşık 15 yıllık sektör tecrübesiyle betonarme ve çelik yapıların statik projelerini hazırlıyoruz. Bizim için iyi bir statik proje, güvenliği sağlarken betonu, donatıyı ve çeliği yerinde kullanan projedir. Bu yüzden taşıyıcı sistem seçiminden kesit ve donatı detayına kadar her adımda, mühendislik disiplini içinde ekonomik ve sahada uygulanabilir optimum çözümü arıyoruz.",
+        "Konut ve ticari binalardan endüstriyel tesislere, depo ve atölyelerden makine temellerine kadar farklı yapı tiplerinde çalışıyoruz. En derin uzmanlık alanımız, deprem etkisinin, hidrodinamik basıncın ve çatlak kontrolünün birlikte ele alındığı su tutan yapılar ve arıtma tesisleri. Türkiye'nin yanı sıra Libya ve Irak'ta da bu alanda projeler hazırladık, hazırlıyoruz. Belediye, organize sanayi bölgesi ve sanayi tesisi projelerinde yükleniciler ve proses firmalarıyla birlikte çalışıyor, ihale aşamasında da mühendislik desteği veriyoruz.",
+        "Yapısal modeli, hesabı ve uygulama çizimlerini her aşamada birbiriyle karşılaştırıyoruz; modelde kurduğumuz davranışın paftada ve sahada da karşılığı olsun istiyoruz. Mimari, geoteknik ve proses disiplinleriyle eşgüdüm içinde ilerliyoruz. İşimiz proje teslimiyle bitmiyor, uygulama aşamasında sahadaki imalatlara teknik destek veriyoruz."
+      ], aboutInfo: "Kurumsal Bilgiler", aboutAlt: "Suluq atıksu arıtma tesisinin betonarme havuzları ve servis köprüleri",
       founder: "Burak Uçar",
       founderRole: "İnşaat Yüksek Mühendisi · Kurucu, Proje Müellifi",
       company: "Vektörel Yapı Proje Mühendislik İnşaat Sanayi ve Ticaret Ltd. Şti.",
@@ -347,12 +347,12 @@
       pendingTitle: "Information Needed",
       prev: "Previous Project", next: "Next Project",
       aboutTitle: "About Us",
+      aboutHeads: ["Our Firm", "What We Work On", "How We Work"],
       about: [
-        "We are Vektörel Yapı Proje Mühendislik, a structural design and engineering firm based in İzmir, Türkiye. We prepare structural calculations and construction drawings for concrete and steel structures and provide engineering support to contractors at tender stage. Our deepest specialism is water-retaining structures and treatment plants.",
-        "In Türkiye, we work on municipal, industrial-zone and industrial plant projects; in Libya and Iraq, on plant projects with contractors and process engineering firms. For water-retaining structures, we design for seismic action, hydrodynamic pressure and crack control to the relevant Turkish and international codes.",
-        "We check the structural model, the calculations and the construction drawings against one another at every stage. We coordinate with geotechnical, architectural and process disciplines and support our design through construction."
-      ],
-      aboutPending: ["Founder photo", "Years of practice and background", "Chamber registration number (if you want it shown)"],
+        "With around 15 years of experience in the industry, Vektörel Yapı Proje Mühendislik designs concrete and steel structures. To us, a good structural design is one that delivers safety while putting concrete, reinforcement and steel only where they do their work. From the choice of structural system to section sizes and reinforcement detailing, we look for the optimum solution: economical, buildable and grounded in sound engineering.",
+        "We work on a wide range of structures, from residential and commercial buildings to industrial plants, and from warehouses and workshops to machine foundations. Our deepest specialism is water-retaining structures and treatment plants, where seismic action, hydrodynamic pressure and crack control have to be resolved together. Alongside our work in Türkiye, we have designed, and continue to design, projects of this kind in Libya and Iraq. On municipal, industrial-zone and industrial plant projects we work with contractors and process engineering firms, and we support them with engineering input at tender stage.",
+        "We check the structural model, the calculations and the construction drawings against one another at every stage, so that the behaviour we model is the behaviour that gets drawn and built. We work in close coordination with architectural, geotechnical and process disciplines. Our job does not end when the drawings are issued: during construction, we provide technical support for the works on site."
+      ], aboutInfo: "Company Details", aboutAlt: "Concrete basins and service bridges at the Suluq wastewater treatment plant",
       founder: "Burak Uçar",
       founderRole: "Civil Engineer (MSc) · Founder, Engineer of Record",
       company: "Vektörel Yapı Proje Mühendislik İnşaat Sanayi ve Ticaret Ltd. Şti.",
@@ -499,12 +499,12 @@
     pendingTitle: "معلومات مطلوبة",
     prev: "المشروع السابق", next: "المشروع التالي",
     aboutTitle: "من نحن",
+    aboutHeads: ["شركتنا", "مجالات عملنا", "أسلوب عملنا"],
     about: [
-      "نحن Vektörel Yapı Proje Mühendislik، مكتب للتصميم الإنشائي والخدمات الهندسية مقرّه إزمير، تركيا. نُعدّ الحسابات الإنشائية والمخططات التنفيذية للمنشآت الخرسانية والفولاذية، ونقدّم الدعم الهندسي للمقاولين في مرحلة المناقصة. وأبرز تخصصاتنا المنشآت الحاوية للمياه ومحطات المعالجة.",
-      "نعمل في تركيا على مشاريع البلديات والمناطق الصناعية والمنشآت الصناعية، وفي ليبيا والعراق على مشاريع المحطات مع المقاولين وشركات هندسة العمليات. وفي المنشآت الحاوية للمياه نحسب الأحمال الزلزالية والضغط الهيدروديناميكي ونتحقق من التشققات وفق الكودات التركية والدولية ذات الصلة.",
-      "نراجع النموذج الإنشائي والحسابات والمخططات التنفيذية ونطابقها مع بعضها في كل مرحلة. ونعمل بالتنسيق مع التخصصات الجيوتقنية والمعمارية وهندسة العمليات، وندعم تصاميمنا طوال مرحلة التنفيذ."
-    ],
-    aboutPending: [],
+      "بخبرة تقارب 15 عاماً في القطاع، تُعدّ Vektörel Yapı Proje Mühendislik التصاميم الإنشائية للمنشآت الخرسانية والفولاذية. والتصميم الإنشائي الجيد في نظرنا هو الذي يحقق السلامة ويستخدم الخرسانة وحديد التسليح والفولاذ في مواضعها الصحيحة. ولذلك نبحث في كل خطوة، من اختيار النظام الإنشائي إلى أبعاد المقاطع وتفاصيل التسليح، عن الحل الأمثل: حل اقتصادي وقابل للتنفيذ ومنضبط هندسياً.",
+      "نعمل على أنواع مختلفة من المنشآت، من المباني السكنية والتجارية إلى المنشآت الصناعية، ومن المستودعات والورش إلى أساسات الآلات. وأبرز تخصصاتنا المنشآت الحاوية للمياه ومحطات المعالجة، حيث تُدرس الأحمال الزلزالية والضغط الهيدروديناميكي والتحقق من التشققات معاً. وإلى جانب تركيا، أعددنا وما زلنا نُعدّ مشاريع في هذا المجال في ليبيا والعراق. ونعمل مع المقاولين وشركات هندسة العمليات في مشاريع البلديات والمناطق الصناعية والمنشآت الصناعية، ونقدّم لهم الدعم الهندسي في مرحلة المناقصة أيضاً.",
+      "نطابق النموذج الإنشائي والحسابات والمخططات التنفيذية مع بعضها في كل مرحلة، ليكون السلوك الذي نمثّله في النموذج هو نفسه في المخططات وفي الموقع. ونعمل بالتنسيق مع التخصصات المعمارية والجيوتقنية وهندسة العمليات. ولا ينتهي عملنا بتسليم المشروع، بل نقدّم الدعم الفني لأعمال التنفيذ في الموقع."
+    ], aboutInfo: "معلومات الشركة", aboutAlt: "أحواض خرسانية وجسور خدمة في محطة سلوق لمعالجة مياه الصرف",
     founder: "Burak Uçar",
     founderRole: "مهندس مدني (ماجستير) · المؤسس، المهندس المصمم",
     company: "Vektörel Yapı Proje Mühendislik İnşaat Sanayi ve Ticaret Ltd. Şti.",
@@ -1152,16 +1152,18 @@
       ctaBlock();
   }
 
+  // Hakkımızda, kurumsal düzen (27.12.2026): fotoğraflı başlık, rakam şeridi, başlıklı metin satırları, kurumsal bilgiler.
   function viewAbout() {
-    var x = t();
-    return '<section class="page-head"><div class="wrap"><h1>' + esc(TC(x.aboutTitle)) + "</h1></div></section>" +
-      '<section class="block block-tight"><div class="wrap about-grid"><div class="prose">' + x.about.map(function (s) { return "<p>" + esc(s) + "</p>"; }).join("") + "</div>" +
-      '<aside><div class="person"><div class="person-ph" aria-hidden="true">BU</div><div><strong>' + esc(x.founder) + "</strong><span>" + esc(x.founderRole) + "</span></div></div>" +
-      '<table class="tblock"><tbody><tr><th scope="row">' + esc(x.companyLabel) + "</th><td>" + esc(x.company) + '</td></tr><tr><th scope="row">' + esc(x.locationLabel) + "</th><td>" + esc(x.location) + "</td></tr></tbody></table>" +
-      (x.aboutPending.length ? '<div class="pending"><strong>' + esc(x.pendingTitle) + "</strong><ul>" + x.aboutPending.map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("") + "</ul></div>" : "") + "</aside></div></section>" +
-      codesStrip();
+    var x = t(), c = counts();
+    var info = [[x.companyLabel, x.company], [x.locationLabel, x.location], [x.mail, '<a href="mailto:' + MAIL + '">' + MAIL + "</a>", true]];
+    return '<section class="p-hero about-hero"><img class="hero-img" fetchpriority="high" src="' + img("suluq-17.jpg") + '" alt="' + esc(x.aboutAlt) + '"><div class="scrim"></div>' +
+      '<div class="wrap hero-body"><div class="eyebrow label" lang="tr">Vektörel Yapı Proje Mühendislik</div><h1>' + esc(TC(x.aboutTitle)) + "</h1></div></section>" +
+      '<div class="wrap"><dl class="stats">' + x.stats.map(function (s) { return '<div><dt class="num">' + c[s[0]] + "</dt><dd>" + esc(s[1]) + "</dd></div>"; }).join("") + "</dl></div>" +
+      '<section class="block about-block"><div class="wrap">' + x.about.map(function (s, i) { return '<div class="about-row"><h2>' + esc(TC(x.aboutHeads[i])) + "</h2><p>" + esc(s) + "</p></div>"; }).join("") + "</div></section>" +
+      codesStrip() +
+      '<section class="block about-block"><div class="wrap"><h2>' + esc(TC(x.aboutInfo)) + '</h2><dl class="about-info">' + info.map(function (r) { return "<div><dt>" + esc(r[0]) + "</dt><dd>" + "<bdi>" + (r[2] ? r[1] : esc(r[1])) + "</bdi>" + "</dd></div>"; }).join("") + "</dl></div></section>" +
+      ctaBlock();
   }
-
   function viewContact() {
     var x = t();
     return '<section class="page-head"><div class="wrap"><h1>' + esc(TC(x.contactTitle)) + '</h1><p class="lead">' + esc(x.contactLead) + "</p></div></section>" +
