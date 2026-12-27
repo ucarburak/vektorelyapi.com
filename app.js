@@ -1303,7 +1303,7 @@
       page: function (v, l) {
         lang = l;
         var r = viewFor(v);
-        return { html: r.html, meta: metaFor(v), chrome: chromeParts(r.active, v), hasHero: /class="hero"|class="p-hero"/.test(r.html) };
+        return { html: r.html, meta: metaFor(v), chrome: chromeParts(r.active, v), hasHero: /class="hero"|class="p-hero( about-hero)?"/.test(r.html) };
       }
     };
     return;
