@@ -250,6 +250,53 @@ window.NOTES = [
   }
  },
  {
+  "slug": "ihale-asamasinda-yapisal-kesif-ve-metraj",
+  "date": "2026-12-28",
+  "cat": "water",
+  "image": {
+   "src": "albayda-2.jpg",
+   "alt": {
+    "tr": "Al Bayda AAT çöktürme havuzları görselleştirmesi",
+    "en": "Al Bayda WWTP clarifiers rendering"
+   }
+  },
+  "related": "al-bayda-ihale",
+  "title": {
+   "tr": "İhale Aşamasında Yapısal Keşif ve Metraj: Yükleniciye Faydası",
+   "en": "Structural Quantities at Tender Stage: What They Offer the Contractor"
+  },
+  "summary": {
+   "tr": "Arıtma tesisi ihalelerinde yapısal keşif ve metraj çalışmasının yükleniciye sağladığı katkıya genel bir bakış.",
+   "en": "A general look at how a structural quantity study supports contractors bidding for treatment plant tenders."
+  },
+  "body": {
+   "tr": [
+    "Arıtma tesisi ve benzeri altyapı ihalelerinde yükleniciler, teklif hazırlarken çoğu zaman kesinleşmiş bir uygulama projesine sahip değildir. İdarenin verdiği şartname ve ön tasarım üzerinden, sınırlı bir sürede gerçekçi bir fiyat oluşturmaları gerekir. İhale aşamasında yapılan yapısal keşif ve metraj çalışması bu noktada devreye girer. Süre kısıtlı olduğu için çalışma, yüklenicinin teklif ekibiyle birlikte ve ihale takvimine göre planlanır.",
+    "## Yapısal Keşif ve Metraj Nedir?",
+    "İhale aşamasındaki yapısal çalışma, tesisteki yapıların taşıyıcı sistemini ön boyutlarla ortaya koyar. Havuzlar, kanallar, binalar ve diğer yapılar için beton, donatı, kalıp ve kazı gibi kalemlerin miktarları bu ön tasarıma göre hesaplanır. Ortaya çıkan metraj, yüklenicinin maliyet hesabının yapısal kısmını oluşturur.",
+    "Bu çalışma bir uygulama projesi değildir. Amacı, teklif için gereken miktarları ve yapıların genel boyutlarını ihale takvimine uygun bir sürede ortaya koymaktır. Birden fazla tesisi kapsayan ihalelerde çalışma, her tesis için ayrı ayrı yürütülür.",
+    "## Yükleniciye Faydası",
+    "Arıtma tesislerinde betonarme işler, inşaat kapsamının önemli bir bölümünü oluşturur. Bu kalemlerin bir ön tasarıma dayanarak hesaplanması, teklif fiyatının daha sağlam bir temele oturmasına yardımcı olur. Miktarların hangi kabullere dayandığının açıkça belirtilmesi, teklif ekibinin fiyatı değerlendirmesini de kolaylaştırır.",
+    "Ön tasarım ayrıca yapıların uygulanabilirliği hakkında erken bir fikir verir. Zemin koşulları, yeraltı suyu ya da deprem tehlikesi gibi konular teklif aşamasında görünür hâle gelir. Projenin yerine ve şartnamesine göre esas alınacak yönetmelikler de bu aşamada dikkate alınır. Böylece teklif, işverenin teknik beklentileriyle uyumlu bir zemine oturur.",
+    "## İhale Sonrası",
+    "İhale kazanıldığında bu çalışma, uygulama projesine geçişte bir başlangıç noktası olur. Teklif aşamasında belirlenen yapı boyutları ve taşıyıcı sistem kararları, uygulama projesinde ayrıntılandırılır. Teklif ile uygulama arasında süreklilik, iş programının ve maliyetin takibini kolaylaştırır. Ana yüklenici ile proses firmasının birlikte çalıştığı işlerde bu çalışma, iki taraf arasındaki teknik eşgüdümü de destekler.",
+    "Vektörel Yapı olarak arıtma tesisi ihalelerinde yükleniciler için yapısal keşif ve metraj çalışmaları hazırlıyoruz. Görseldeki görselleştirme, Libya'daki Al Bayda AAT İhale Dosyası projesine aittir."
+   ],
+   "en": [
+    "When bidding for treatment plants and similar infrastructure, contractors rarely have a finalised construction design to work from. They need to arrive at a realistic price within a limited time, based on the employer's specification and preliminary design. This is where a structural quantity study at tender stage comes in. Because time is short, the study is planned with the contractor's bid team and around the tender timetable.",
+    "## What the Study Involves",
+    "At tender stage, the structural work sets out the structural system of each facility with preliminary dimensions. Quantities of concrete, reinforcement, formwork and excavation are then calculated from this preliminary design for the basins, channels, buildings and other structures. The resulting bill of quantities forms the structural part of the contractor's cost estimate.",
+    "The study is not a construction design. Its purpose is to provide the quantities and overall dimensions needed for the bid within the tender timetable. Where a tender covers several plants, the study is carried out for each plant separately.",
+    "## What It Offers the Contractor",
+    "At treatment plants, reinforced concrete work makes up a significant share of the construction scope. Basing these quantities on a preliminary design helps the bid price rest on firmer ground. Stating clearly which assumptions the quantities are based on also makes it easier for the bid team to review the price.",
+    "A preliminary design also gives an early view of buildability. Issues such as ground conditions, groundwater and seismic hazard become visible at bid stage. The codes that apply, which depend on the project location and specification, are also taken into account at this stage, so the bid is aligned with the employer's technical expectations.",
+    "## After the Tender",
+    "If the contract is awarded, the study becomes a starting point for the construction design. Structure dimensions and structural system decisions made at bid stage are developed in detail. Continuity between bid and construction design makes it easier to track programme and cost. Where a main contractor and a process company bid together, the study also supports technical coordination between them.",
+    "At Vektörel Yapı, we prepare structural quantity studies for contractors bidding for treatment plant tenders. The rendering shown is from the Al Bayda WWTP Tender Design in Libya."
+   ]
+  }
+ },
+ {
   "slug": "celik-mi-betonarme-mi-depremde-hangisi-daha-dayanikli",
   "date": "2026-12-02",
   "cat": "steel",

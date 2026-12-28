@@ -48,6 +48,7 @@
 
 ## Technical Notes
 
+- [Structural Quantities at Tender Stage: What They Offer the Contractor](https://www.vektorelyapi.com/en/technical-notes/ihale-asamasinda-yapisal-kesif-ve-metraj/): A general look at how a structural quantity study supports contractors bidding for treatment plant tenders.
 - [Equipment and Machine Foundations: Why They Need Their Own Design](https://www.vektorelyapi.com/en/technical-notes/ekipman-ve-makine-temelleri/): A short overview of what sets equipment and machine foundations apart from ordinary foundations in industrial facilities.
 - [Structures Divided by Joints: Each Block Is a Structure of Its Own](https://www.vektorelyapi.com/en/technical-notes/derzle-bolunen-yapilar/): An expansion joint does more than physically separate a structure. Each part it creates is designed as a structure of its own, with its own lateral system, seismic behaviour and foundation.
 - [Seismic Analysis in Treatment Plants: Why Water-Retaining Structures Are Not Analysed Like Buildings](https://www.vektorelyapi.com/en/technical-notes/aritma-tesislerinde-deprem-hesabi/): Structural analysis software sets up seismic analysis for buildings. In water-retaining structures, even defining the water as mass in the model is not enough on its own.
